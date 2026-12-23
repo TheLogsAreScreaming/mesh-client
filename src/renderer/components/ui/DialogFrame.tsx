@@ -26,7 +26,7 @@ export interface DialogFrameProps {
   role?: 'dialog' | 'alertdialog';
   /** Close on backdrop click (default true). */
   dismissOnBackdrop?: boolean;
-  /** Ignores the backdrop while work is in flight. */
+  /** Marks the dialog busy and ignores the backdrop while work is in flight. */
   busy?: boolean;
   /** Stacking order; defaults to z-50. */
   zIndex?: number;
@@ -101,13 +101,14 @@ export function DialogFrame({
       const nodes = dialogFocusables(panel);
       if (nodes.length === 0) {
         e.preventDefault();
+        panel.focus();
         return;
       }
       const first = nodes[0];
       const last = nodes[nodes.length - 1];
       const active = document.activeElement;
       if (e.shiftKey) {
-        if (active === first || !panel.contains(active)) {
+        if (active === first || active === panel || !panel.contains(active)) {
           e.preventDefault();
           last.focus();
         }
@@ -155,6 +156,7 @@ export function DialogFrame({
         ref={panelRef}
         role={role}
         aria-modal="true"
+        aria-busy={busy || undefined}
         aria-labelledby={labelledBy}
         aria-describedby={describedBy}
         tabIndex={-1}

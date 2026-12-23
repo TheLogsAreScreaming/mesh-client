@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "As rotas são mostradas apenas para mensagens do canal.",
       "unavailableNotCaptured": "Rota não disponível: as rotas são mantidas apenas para mensagens recentes desta sessão.",
       "notRecorded": "Os pacotes nesta rede registram quantos relés eles passaram, não quais."
-    }
+    },
+    "sendSignalReport": "Enviar relatório de sinal",
+    "signalReportUnavailable": "As estatísticas de recepção não estão disponíveis ou não cabem em uma resposta.",
+    "unpinConversation": "Desafixar esta conversa",
+    "pinConversationFailed": "Não foi possível guardar o PIN. O armazenamento pode estar cheio ou desativado.",
+    "pinConversation": "Fixar esta conversa",
+    "unarchiveConversation": "Desarquivar esta conversa",
+    "archiveConversation": "Arquivar esta conversa",
+    "archiveConversationFailed": "Não foi possível salvar o arquivo. O armazenamento pode estar cheio ou desativado.",
+    "showArchivedConversations": "Mostrar conversas arquivadas ({{count}})",
+    "hideArchivedConversations": "Ocultar conversas arquivadas",
+    "outboxStatusScheduled": "Agendado para {{time}}",
+    "outboxScheduledEdit": "Editar",
+    "outboxStatusScheduledDue": "Agendado — aguardando envio",
+    "outboxScheduledEditAria": "Editar mensagem agendada",
+    "outboxScheduledSendNow": "Enviar agora",
+    "outboxScheduledSendNowAria": "Enviar mensagem agendada agora"
   },
   "chatPayload": {
     "mention": "Mencionar {{label}}",
@@ -1104,7 +1120,8 @@
     "stageAutoConnectingBle": "Conectando-se a {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[País]/[Estado], por exemplo. msh/CO/EUA",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "Escopo de envio efetivo: {{scope}}",
       "scopeHint": "Salvo neste aplicativo para este rádio e canal. O padrão segue a configuração do escopo de Rádio. Substituições se aplicam temporariamente para enviar e restaurar a configuração de Rádio depois. A configuração do repetidor determina o encaminhamento.",
       "scopeNeedsIdentity": "As preferências de escopo estão disponíveis após a descoberta de identidade de rádio.",
-      "scopeSaveFailed": "Canal salvo, mas seu escopo de envio não pôde ser salvo neste aplicativo. Tente salvar novamente."
+      "scopeSaveFailed": "Canal salvo, mas seu escopo de envio não pôde ser salvo neste aplicativo. Tente salvar novamente.",
+      "keepOpen": "Manter aberto após adicionar",
+      "slotsFull": "Todos os espaços de canal estão ocupados. Remova um canal antes de adicionar outro.",
+      "added": "{{name}} adicionado.",
+      "alreadyAdded": "{{name}} já foi adicionado."
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "senderPlaceholder": "nome do termo ou id",
     "meshcore": "MeshCore",
     "channel": "Canal {{index}}",
-    "meshtastic": "Meshtastic"
+    "meshtastic": "Meshtastic",
+    "openFromChat": "Pesquisar todas as conversas"
   },
   "unifiedInbox": {
     "title": "Caixa de entrada unificada",

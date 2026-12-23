@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "路由仅针对频道消息显示。",
       "unavailableNotCaptured": "路由不可用：路由仅保留用于来自此会话的最新消息。",
       "notRecorded": "此网络上的数据包记录它们通过了多少个中继，而不是哪些中继。"
-    }
+    },
+    "sendSignalReport": "发送信号报告",
+    "signalReportUnavailable": "接收统计数据不可用或无法放入一条回复。",
+    "pinConversation": "固定此对话",
+    "unpinConversation": "取消固定此对话",
+    "pinConversationFailed": "无法保存PIN。存储空间可能已满或已禁用。",
+    "archiveConversation": "封存此对话",
+    "unarchiveConversation": "取消封存此对话",
+    "archiveConversationFailed": "无法保存存档。存储空间可能已满或已禁用。",
+    "showArchivedConversations": "显示已存档的对话（ {{count}} ）",
+    "hideArchivedConversations": "隐藏已存档的对话",
+    "outboxStatusScheduled": "定于{{time}}",
+    "outboxScheduledEdit": "修改",
+    "outboxStatusScheduledDue": "已安排—正在等待发送",
+    "outboxScheduledEditAria": "编辑定时消息",
+    "outboxScheduledSendNow": "现在发送",
+    "outboxScheduledSendNowAria": "立即发送定时消息"
   },
   "chatPayload": {
     "mention": "提及{{label}}",
@@ -1104,7 +1120,8 @@
     "stageAutoConnectingBle": "正在连接到 {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[国家/地区]/[州]，例如msh/CO/美国",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "有效发送范围： {{scope}}",
       "scopeHint": "已为此广播和频道保存在此应用中。默认遵循无线电范围设置。替代临时应用于发送并在之后还原收音机设置。中继器配置决定转发。",
       "scopeNeedsIdentity": "无线电身份发现后可使用视野镜(Scope)首选项。",
-      "scopeSaveFailed": "频道已保存，但其发送范围无法保存在此应用中。重试保存。"
+      "scopeSaveFailed": "频道已保存，但其发送范围无法保存在此应用中。重试保存。",
+      "keepOpen": "添加后保持打开",
+      "slotsFull": "所有频道位置已满。请先移除一个频道，再添加其他频道。",
+      "added": "已添加 {{name}}。",
+      "alreadyAdded": "{{name}} 已添加。"
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "senderPlaceholder": "用户名或 ID",
     "directMessage": "直接发送消息",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "搜索所有对话"
   },
   "unifiedInbox": {
     "results": "收件箱消息",

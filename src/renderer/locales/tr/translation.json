@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "Güzergahlar yalnızca kanal mesajları için gösterilir.",
       "unavailableNotCaptured": "Güzergah mevcut değil: güzergahlar yalnızca bu oturumdan gelen son mesajlar için tutulur.",
       "notRecorded": "Bu ağdaki paketler, hangilerini değil, kaç röle geçtiklerini kaydeder."
-    }
+    },
+    "sendSignalReport": "Sinyal raporu gönder",
+    "signalReportUnavailable": "Alım istatistikleri mevcut değil veya tek bir yanıta sığmıyor.",
+    "pinConversation": "Bu görüşmeyi sabitle",
+    "unpinConversation": "Bu görüşmenin sabitlemesini kaldır",
+    "unarchiveConversation": "Bu görüşmeyi arşivden çıkar",
+    "pinConversationFailed": "PIN kaydedilemedi. Depolama alanı dolu veya devre dışı olabilir.",
+    "archiveConversation": "Bu konuşmayı arşivle",
+    "archiveConversationFailed": "Arşiv kaydedilemedi. Depolama alanı dolu veya devre dışı olabilir.",
+    "hideArchivedConversations": "Arşivlenen konuşmaları gizle",
+    "showArchivedConversations": "Arşivlenmiş görüşmeleri göster ({{count}})",
+    "outboxStatusScheduled": "{{time}} için planlandı",
+    "outboxScheduledEdit": "Düzenlemek",
+    "outboxScheduledEditAria": "Planlanmış mesajı düzenle",
+    "outboxStatusScheduledDue": "Planlandı — gönderilmeyi bekliyor",
+    "outboxScheduledSendNowAria": "Planlanmış mesajı şimdi gönder",
+    "outboxScheduledSendNow": "Şimdi gönder"
   },
   "chatPayload": {
     "mention": "{{label}}'dan bahsedin",
@@ -1104,7 +1120,8 @@
     "stageAutoConnectingBle": "{{deviceName}}'a bağlanılıyor…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Ülke]/[Eyalet], ör. msh/CO/ABD",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "Geçerli gönderme kapsamı: {{scope}}",
       "scopeHint": "Bu radyo ve kanal için bu uygulamaya kaydedildi. Varsayılan, Radyo kapsamı ayarını takip eder. Geçersiz kılmalar, daha sonra Radyo ayarını göndermek ve geri yüklemek için geçici olarak geçerlidir. Tekrarlayıcı yapılandırması yönlendirmeyi belirler.",
       "scopeNeedsIdentity": "Radyo kimliği keşfinden sonra kapsam tercihleri mevcuttur.",
-      "scopeSaveFailed": "Kanal kaydedildi, ancak gönderme kapsamı bu uygulamaya kaydedilemedi. Kaydetmeyi Yeniden Dene."
+      "scopeSaveFailed": "Kanal kaydedildi, ancak gönderme kapsamı bu uygulamaya kaydedilemedi. Kaydetmeyi Yeniden Dene.",
+      "keepOpen": "Ekledikten sonra açık tut",
+      "slotsFull": "Tüm kanal yuvaları dolu. Başka bir kanal eklemeden önce bir kanalı kaldırın.",
+      "added": "{{name}} eklendi.",
+      "alreadyAdded": "{{name}} zaten eklenmiş."
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "directMessage": "Doğrudan mesaj",
     "channel": "Kanal {{index}}",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Tüm konuşmaları ara"
   },
   "unifiedInbox": {
     "empty": "Gösterilecek alınan mesaj yok.",

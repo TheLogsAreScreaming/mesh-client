@@ -811,7 +811,23 @@
       "notRecorded": "Pakiety w tej sieci rejestrują, ile przekaźników minęły, a nie które.",
       "reachedYouInHops_few": "Dotarło w {{count}} przeskokach",
       "reachedYouInHops_many": "Dotarło w {{count}} przeskokach"
-    }
+    },
+    "sendSignalReport": "Wyślij raport sygnału",
+    "signalReportUnavailable": "Statystyki odbioru są niedostępne lub nie mieszczą się w jednej odpowiedzi.",
+    "unpinConversation": "Odepnij tę rozmowę",
+    "pinConversation": "Przypnij tę rozmowę",
+    "pinConversationFailed": "Nie udało się zapisać kodu PIN. Pamięć może być pełna lub wyłączona.",
+    "archiveConversation": "Zarchiwizuj tę rozmowę",
+    "unarchiveConversation": "Przywróć tę rozmowę",
+    "showArchivedConversations": "Pokaż zarchiwizowane rozmowy ({{count}})",
+    "archiveConversationFailed": "Nie można zapisać archiwum. Pamięć może być pełna lub wyłączona.",
+    "hideArchivedConversations": "Ukryj zarchiwizowane rozmowy",
+    "outboxStatusScheduled": "Zaplanowano na {{time}}",
+    "outboxScheduledEdit": "Redagować",
+    "outboxScheduledEditAria": "Edytuj zaplanowaną wiadomość",
+    "outboxScheduledSendNowAria": "Wyślij teraz zaplanowaną wiadomość",
+    "outboxStatusScheduledDue": "Zaplanowano — oczekuje na wysłanie",
+    "outboxScheduledSendNow": "Wyślij teraz"
   },
   "chatPayload": {
     "mention": "Wspomnij o {{label}}",
@@ -1136,7 +1152,8 @@
     "stageAutoConnectingBle": "Łączenie z {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Kraj]/[Stan], np. msh/CO/US",
@@ -3540,7 +3557,11 @@
       "scopeEffective": "Efektywny zakres wysyłania: {{scope}}",
       "scopeHint": "Zapisano w tej aplikacji dla tego radia i kanału. Wartość domyślna jest zgodna z ustawieniem zakresu radiokomunikacyjnego. Zastąpienia mają tymczasowe zastosowanie do późniejszego wysyłania i przywracania ustawień Radia. Konfiguracja przemiennika określa przekazywanie.",
       "scopeNeedsIdentity": "Preferencje zakresu są dostępne po wykryciu tożsamości radiowej.",
-      "scopeSaveFailed": "Kanał został zapisany, ale jego zakres wysyłania nie mógł zostać zapisany w tej aplikacji. Spróbuj ponownie zapisać."
+      "scopeSaveFailed": "Kanał został zapisany, ale jego zakres wysyłania nie mógł zostać zapisany w tej aplikacji. Spróbuj ponownie zapisać.",
+      "keepOpen": "Pozostaw otwarte po dodaniu",
+      "slotsFull": "Wszystkie miejsca na kanały są zajęte. Usuń kanał przed dodaniem kolejnego.",
+      "added": "Dodano {{name}}.",
+      "alreadyAdded": "{{name}} już dodano."
     },
     "regions": {
       "UNSET": {
@@ -5839,7 +5860,8 @@
     "senderPlaceholder": "Imię lub identyfikator",
     "channel": "Kanał {{index}}",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Przeszukaj wszystkie rozmowy"
   },
   "unifiedInbox": {
     "empty": "Brak odebranych wiadomości do pokazania.",

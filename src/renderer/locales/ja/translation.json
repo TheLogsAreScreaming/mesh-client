@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "ルートはチャンネルメッセージに対してのみ表示されます。",
       "unavailableNotCaptured": "ルートは利用できません：ルートは、このセッションからの最近のメッセージに対してのみ保持されます。",
       "notRecorded": "このネットワーク上のパケットは、どのリレーを通過させたかではなく、どのリレーを通過させたかを記録します。"
-    }
+    },
+    "sendSignalReport": "シグナルレポートを送信",
+    "signalReportUnavailable": "受信統計が利用できないか、1つの返信に収まらない。",
+    "pinConversation": "この会話をピン留めする",
+    "unpinConversation": "この会話の固定を解除する",
+    "unarchiveConversation": "この会話のアーカイブを解除する",
+    "archiveConversation": "この会話をアーカイブする",
+    "pinConversationFailed": "ピンを保存できませんでした。ストレージがいっぱいであるか、無効になっている可能性があります。",
+    "hideArchivedConversations": "アーカイブされた会話を非表示にする",
+    "showArchivedConversations": "アーカイブされた会話を表示する ({{count}})",
+    "archiveConversationFailed": "アーカイブを保存できませんでした。ストレージがいっぱいであるか、無効になっている可能性があります。",
+    "outboxStatusScheduledDue": "スケジュール済み — 送信を待機中",
+    "outboxScheduledEdit": "編集",
+    "outboxScheduledEditAria": "スケジュールされたメッセージを編集する",
+    "outboxScheduledSendNowAria": "スケジュールされたメッセージを今すぐ送信する",
+    "outboxScheduledSendNow": "今すぐ送信",
+    "outboxStatusScheduled": "{{time}}に予定されています"
   },
   "chatPayload": {
     "mention": "{{label}} について言及してください",
@@ -1104,7 +1120,8 @@
     "stageAutoConnectingBle": "{{deviceName}} に接続中…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[国]/[州]、例: msh/コロラド州/米国",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "有効な送信範囲： {{scope}}",
       "scopeHint": "このラジオとチャンネル用にこのアプリに保存されました。デフォルトは、ラジオスコープ設定に従います。オーバーライドは一時的に送信に適用され、その後ラジオ設定を復元します。リピータ構成は、転送を決定します。",
       "scopeNeedsIdentity": "スコープ設定は、無線アイデンティティ発見後に利用できます。",
-      "scopeSaveFailed": "チャンネルは保存されましたが、送信範囲をこのアプリに保存できませんでした。保存を再試行してください。"
+      "scopeSaveFailed": "チャンネルは保存されましたが、送信範囲をこのアプリに保存できませんでした。保存を再試行してください。",
+      "keepOpen": "追加後も開いたままにする",
+      "slotsFull": "チャンネルの空きがありません。別のチャンネルを追加する前に、既存のチャンネルを削除してください。",
+      "added": "{{name}} を追加しました。",
+      "alreadyAdded": "{{name}} は追加済みです。"
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "meshtastic": "Meshtastic",
     "channel": "チャンネル {{index}}",
     "directMessage": "ダイレクトメッセージ",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "すべての会話を検索"
   },
   "unifiedInbox": {
     "open": "統合された受信トレイを開く",

@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "Les itinéraires sont affichés pour les messages de canal uniquement.",
       "unavailableNotCaptured": "Itinéraire non disponible : les itinéraires sont conservés uniquement pour les messages récents de cette session.",
       "notRecorded": "Les paquets sur ce réseau enregistrent combien de relais ils ont passés, pas lesquels."
-    }
+    },
+    "sendSignalReport": "Envoyer un rapport de signal",
+    "signalReportUnavailable": "Les statistiques de réception ne sont pas disponibles ou ne tiennent pas dans une seule réponse.",
+    "pinConversation": "Épingler cette conversation",
+    "unpinConversation": "Désépingler cette conversation",
+    "archiveConversation": "Archiver cette conversation",
+    "pinConversationFailed": "Impossible d'enregistrer le code PIN. Le stockage peut être complet ou désactivé.",
+    "unarchiveConversation": "Désarchiver cette conversation",
+    "showArchivedConversations": "Afficher les conversations archivées ({{count}})",
+    "archiveConversationFailed": "Impossible d'enregistrer l'archive. Le stockage peut être complet ou désactivé.",
+    "hideArchivedConversations": "Masquer les conversations archivées",
+    "outboxStatusScheduled": "Prévu pour {{time}}",
+    "outboxScheduledEdit": "editer",
+    "outboxStatusScheduledDue": "Planifié — en attente d'envoi",
+    "outboxScheduledSendNow": "Envoyer maintenant",
+    "outboxScheduledEditAria": "Modifier le message planifié",
+    "outboxScheduledSendNowAria": "Envoyer le message programmé maintenant"
   },
   "chatPayload": {
     "mention": "Mention {{label}}",
@@ -1103,7 +1119,8 @@
     "stageAutoConnectingBle": "Connexion à {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Pays]/[État], par ex. msh/CO/US",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "Périmètre d'envoi effectif : {{scope}}",
       "scopeHint": "Enregistré dans cette application pour cette radio et cette chaîne. La valeur par défaut suit le réglage de la portée radio. Les remplacements s'appliquent temporairement aux envois et à la restauration du paramètre Radio par la suite. La configuration du répéteur détermine le transfert.",
       "scopeNeedsIdentity": "Les préférences de portée sont disponibles après la découverte de l'identité radio.",
-      "scopeSaveFailed": "Canal enregistré, mais son étendue d'envoi n'a pas pu être enregistrée dans cette application. Réessayez d'enregistrer."
+      "scopeSaveFailed": "Canal enregistré, mais son étendue d'envoi n'a pas pu être enregistrée dans cette application. Réessayez d'enregistrer.",
+      "keepOpen": "Garder ouvert après l’ajout",
+      "slotsFull": "Tous les emplacements de canaux sont occupés. Supprimez un canal avant d’en ajouter un autre.",
+      "added": "{{name}} a été ajouté.",
+      "alreadyAdded": "{{name}} est déjà ajouté."
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "directMessage": "Message privé",
     "channel": "Canal {{index}}",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Rechercher toutes les conversations"
   },
   "unifiedInbox": {
     "title": "Boîte de réception unifiée",
