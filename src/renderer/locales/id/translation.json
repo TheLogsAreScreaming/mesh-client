@@ -6135,5 +6135,119 @@
     "unitIdTaken": "ID Unit {{unitId}} sudah ditetapkan ke kontak lain.",
     "teamMessagePrefix": "Pesan Tim:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Saya konfirmasi perangkat USB adalah {{board}}, kabel dan daya stabil, dan saya sudah mencadangkan pengaturan serta kunci.",
+    "aria": {
+      "acknowledge": "Konfirmasi daftar periksa flash",
+      "board": "Papan untuk flash",
+      "cancel": "Batalkan flash firmware",
+      "expectedSha": "Ringkasan SHA-256 yang diharapkan",
+      "file": "Berkas firmware untuk flash",
+      "flash": "Flash firmware ke perangkat"
+    },
+    "blockers": {
+      "boardMismatch": "Papan yang dipilih tidak cocok dengan radio yang terhubung.",
+      "boardUnsupported": "Radio yang terhubung bukan papan yang didukung.",
+      "lowBattery": "Baterai di bawah {{percent}}% — isi daya atau colokkan perangkat lalu coba lagi.",
+      "noBoard": "Pilih papan.",
+      "noImage": "Pilih berkas firmware yang valid.",
+      "notAcknowledged": "Konfirmasi daftar periksa di bawah.",
+      "serialConnectionOpen": "Putuskan koneksi serial USB radio sebelum flash — Mesh Hub membutuhkan port."
+    },
+    "boardLabel": "Papan",
+    "boardLocked": "Terdeteksi dari radio terhubung: {{board}}",
+    "boardManualHint": "Radio tidak teridentifikasi otomatis. Pilih papan secara manual.",
+    "boardPlaceholder": "Pilih papan…",
+    "boardUnsupported": "Radio terhubung melaporkan «{{reported}}», bukan target flash yang didukung. Flash dinonaktifkan.",
+    "cancel": "Batalkan flash",
+    "cancelled": "Flash dibatalkan. Perangkat mungkin perlu di-flash lagi — lihat pemulihan di bawah.",
+    "cancelling": "Membatalkan…",
+    "checksum": {
+      "expectedHint": "Tempel ringkasan di samping aset di halaman rilis. Ketidakcocokan memblokir flash.",
+      "expectedLabel": "SHA-256 yang diharapkan (opsional)",
+      "fileLabel": "SHA-256 berkas",
+      "payloadLabel": "SHA-256 citra"
+    },
+    "enterDfuHint": "Papan nRF52 harus dalam bootloader (DFU) dulu: gunakan Enter DFU mode di atas, ketuk reset dua kali, atau tombol di bawah, lalu Flash.",
+    "errors": {
+      "checksumInvalid": "SHA-256 yang diharapkan bukan ringkasan hex 64 karakter yang valid.",
+      "checksumMismatch": "SHA-256 berkas tidak cocok dengan ringkasan yang diharapkan. Jangan flash — unduh lagi.",
+      "dfuPackageInvalid": "Paket DFU nRF52 tidak valid atau tidak didukung (DFU serial legacy hanya aplikasi dengan checksum cocok).",
+      "imageAmbiguous": "Arsip berisi lebih dari satu citra cocok. Ekstrak berkas yang tepat dan pilih.",
+      "imageBoardMismatch": "Firmware ini untuk papan lain ({{detail}}). Pilih papan yang cocok atau berkas lain.",
+      "imageBoardMismatchGeneric": "Firmware ini untuk papan berbeda dari yang dipilih.",
+      "imageChipMismatch": "Citra dibangun untuk chip berbeda dari papan terpilih.",
+      "imageEmpty": "Berkas firmware kosong.",
+      "imageHeaderInvalid": "Berkas bukan citra firmware ESP32 yang valid.",
+      "imageNameUnrecognized": "Nama berkas ini bukan citra firmware yang dikenali untuk papan terpilih.",
+      "imageNotCompanion": "Ini bukan firmware companion radio. Mesh Hub hanya flash citra companion.",
+      "imageNotFoundForBoard": "Arsip tidak berisi citra firmware untuk papan terpilih.",
+      "imageNotFullImage": "Bukan citra full-flash yang ditulis Mesh Hub (gunakan .factory.bin, -merged.bin atau DFU .zip).",
+      "imageTooLarge": "Citra lebih besar dari flash papan terpilih.",
+      "imageTooSmall": "Berkas terlalu kecil untuk citra full-flash.",
+      "readFailed": "Berkas firmware tidak dapat dibaca."
+    },
+    "fileHint": {
+      "meshcore": "Pilih companion-radio -merged.bin (ESP32) atau .zip (nRF52) untuk papan Anda dari rilis MeshCore.",
+      "meshtastic": "Pilih .zip rilis firmware Meshtastic (firmware-esp32s3-….zip atau firmware-nrf52840-….zip) atau .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Berkas firmware",
+    "flash": "Flash firmware",
+    "flashing": "Flashing… {{progress}}%",
+    "imageReady": "Siap: {{name}} ({{size}})",
+    "imageVersion": "Versi: {{version}}",
+    "recovery": {
+      "docs": "Lebih lanjut: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: bootloader ROM tidak bisa ditimpa. Tahan BOOT, ketuk RESET, lepas BOOT dan flash lagi, atau flasher web vendor.",
+      "nrf52": "nRF52: ketuk RESET dua kali untuk bootloader UF2 (drive muncul), seret .uf2 papan, atau coba flash di sini.",
+      "title": "Jika flash gagal"
+    },
+    "releases": {
+      "meshcore": "Buka rilis firmware MeshCore",
+      "meshtastic": "Buka rilis firmware Meshtastic"
+    },
+    "successEsp32": "Firmware ditulis dan diverifikasi. Perangkat reboot — tunggu ~30 detik lalu sambungkan lagi.",
+    "successNrf52": "Firmware dikirim ke bootloader. Reboot — tunggu ~30 detik lalu sambungkan.",
+    "summary": "Pasang atau perbarui firmware via USB. Hanya papan yang terdaftar; lainnya ditolak sebelum menulis.",
+    "supportedBoards": "Papan didukung: {{boards}}",
+    "title": "Flash firmware perangkat",
+    "validating": "Memeriksa firmware…",
+    "warnings": {
+      "batteryUnknown": "Level baterai tidak diketahui — pastikan terisi atau daya eksternal.",
+      "cable": "Kabel USB data langsung ke komputer (tanpa hub); jangan cabut saat flash.",
+      "connectionDrops": "Koneksi radio terputus saat reboot.",
+      "espBootloader": "Mesh Hub mereset papan ke bootloader ROM ESP32. Jika tidak, tahan BOOT, RESET, lepas BOOT.",
+      "nrf52Bootloader": "nRF52 flash via bootloader DFU serial. Bootloader tidak diubah; gagal bisa diulang.",
+      "settingsReset": "Full-flash dapat menghapus pengaturan, saluran, kunci. Ekspor cadangan dulu.",
+      "unverifiedBoard": "Radio tidak teridentifikasi — pilihan papan belum diverifikasi. Papan salah bisa brick perangkat."
+    },
+    "warningsTitle": "Sebelum flash"
+  },
+  "flasher": {
+    "enterDfuMode": "Masuk ke mode DFU",
+    "enterDfuHint": "Untuk papan nRF52: menempatkan perangkat ke mode bootloader USB DFU (1200 baud touch).",
+    "flashing": "Berkedip… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Serial Web tidak tersedia di lingkungan ini.",
+      "portSelectionCancelled": "Pemilihan port serial dibatalkan.",
+      "portInUse": "Port serial sudah terbuka. Hentikan koneksi lain dan coba lagi.",
+      "generic": "Operasi gagal: {{message}}",
+      "esp32SyncFailed": "Tidak dapat menyinkronkan dengan bootloader ESP32. Periksa kabel USB dan port, hentikan aplikasi lain menggunakan port serial, dan coba lagi.",
+      "flashTransferTooSmall": "Transfer firmware tidak selesai — hampir tidak ada data yang ditulis. Pastikan Anda memilih port USB yang benar dan papan masuk ke mode bootloader.",
+      "flashMd5Mismatch": "Verifikasi firmware gagal setelah ditulis. Coba lagi dengan kabel atau port USB yang berbeda; jika terus berlanjut, unduh ulang zip firmware.",
+      "portSelectionTimedOut": "Waktu pemilihan port serial habis. Pilih port dari daftar dalam waktu dua menit, atau coba lagi flash untuk menggunakan kembali port terakhir.",
+      "noSerialPorts": "Tidak ditemukan port serial USB. Hubungkan papan Anda melalui USB dan coba lagi.",
+      "esp32FlashStalled": "Transfer firmware terhenti tanpa kemajuan. Coba kabel atau port USB lain, masuk ke mode bootloader (tahan BOOT, ketuk RESET), dan flash lagi.",
+      "unknown": "Kesalahan tak terduga terjadi.",
+      "esp32ChipMismatch": "Chip terhubung tidak cocok dengan papan. Tidak ada yang ditulis. Periksa papan dan port USB.",
+      "flashCancelled": "Flash dibatalkan.",
+      "imageExceedsFlash": "Citra lebih besar dari flash perangkat. Tidak ada yang ditulis."
+    },
+    "selectSerialPort": "Pilih port serial",
+    "noSerialPorts": "Tidak ditemukan port serial USB.",
+    "noSerialPortsHint": "Hubungkan papan Anda melalui USB. Perangkat Bluetooth di log diabaikan; hanya port serial USB yang dapat digunakan untuk berkedip.",
+    "lastUsedPort": "Terakhir digunakan",
+    "esp32Syncing": "Menghubungkan ke bootloader ESP32…"
   }
 }

@@ -6135,5 +6135,119 @@
     "unitIdTaken": "La unidad ID {{unitId}} ya está asignada a otro contacto.",
     "teamMessagePrefix": "Mensaje del equipo:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Confirmo que el dispositivo conectado por USB es un {{board}}, tiene cable y alimentación estables y he hecho copia de seguridad de ajustes y claves.",
+    "aria": {
+      "acknowledge": "Confirmar lista de comprobación del flasheo",
+      "board": "Placa a flashear",
+      "cancel": "Cancelar el flasheo del firmware",
+      "expectedSha": "Resumen SHA-256 esperado",
+      "file": "Archivo de firmware a flashear",
+      "flash": "Flashear firmware en el dispositivo"
+    },
+    "blockers": {
+      "boardMismatch": "La placa seleccionada no coincide con la radio conectada.",
+      "boardUnsupported": "La radio conectada no es una placa compatible.",
+      "lowBattery": "La batería está por debajo del {{percent}} % — carga el dispositivo o conéctalo a la corriente e inténtalo de nuevo.",
+      "noBoard": "Selecciona una placa.",
+      "noImage": "Selecciona un archivo de firmware válido.",
+      "notAcknowledged": "Confirma la lista de comprobación abajo.",
+      "serialConnectionOpen": "Desconecta la conexión serie USB de la radio antes de flashear — Mesh Hub necesita el puerto."
+    },
+    "boardLabel": "Placa",
+    "boardLocked": "Detectado desde la radio conectada: {{board}}",
+    "boardManualHint": "La radio no se identificó automáticamente. Elige la placa manualmente.",
+    "boardPlaceholder": "Selecciona tu placa…",
+    "boardUnsupported": "La radio conectada informa «{{reported}}», que no es un destino de flasheo compatible. El flasheo está deshabilitado.",
+    "cancel": "Cancelar flasheo",
+    "cancelled": "Flasheo cancelado. Puede que haya que flashear de nuevo — consulta los pasos de recuperación abajo.",
+    "cancelling": "Cancelando…",
+    "checksum": {
+      "expectedHint": "Pega el resumen que aparece junto al archivo en la página de la versión. Una discrepancia bloquea el flasheo.",
+      "expectedLabel": "SHA-256 esperado (opcional)",
+      "fileLabel": "SHA-256 del archivo",
+      "payloadLabel": "SHA-256 de la imagen"
+    },
+    "enterDfuHint": "Las placas nRF52 deben estar en bootloader (DFU): usa Enter DFU mode arriba, doble toque en reset o el botón abajo, luego Flash.",
+    "errors": {
+      "checksumInvalid": "El SHA-256 esperado no es un resumen hex de 64 caracteres válido.",
+      "checksumMismatch": "El SHA-256 del archivo no coincide con el resumen esperado. No flashees — descárgalo de nuevo.",
+      "dfuPackageInvalid": "El paquete DFU nRF52 no es válido o no es compatible (DFU serial legacy solo aplicación con checksum coincidente).",
+      "imageAmbiguous": "El archivo contiene más de una imagen coincidente. Extrae el archivo exacto y selecciónalo.",
+      "imageBoardMismatch": "Este firmware es para otra placa ({{detail}}). Elige la placa correcta u otro archivo.",
+      "imageBoardMismatchGeneric": "Este firmware es para una placa distinta a la seleccionada.",
+      "imageChipMismatch": "La imagen se compiló para un chip distinto al de la placa seleccionada.",
+      "imageEmpty": "El archivo de firmware está vacío.",
+      "imageHeaderInvalid": "El archivo no es una imagen de firmware ESP32 válida.",
+      "imageNameUnrecognized": "Este nombre de archivo no es una imagen de firmware reconocida para la placa seleccionada.",
+      "imageNotCompanion": "No es firmware de radio companion. Mesh Hub solo flashea imágenes companion.",
+      "imageNotFoundForBoard": "El archivo no contiene imagen de firmware para la placa seleccionada.",
+      "imageNotFullImage": "No es la imagen de flasheo completa que escribe Mesh Hub (usa .factory.bin, -merged.bin o DFU .zip).",
+      "imageTooLarge": "La imagen es más grande que la flash de la placa seleccionada.",
+      "imageTooSmall": "El archivo es demasiado pequeño para ser imagen full-flash.",
+      "readFailed": "No se pudo leer el archivo de firmware."
+    },
+    "fileHint": {
+      "meshcore": "Elige companion-radio -merged.bin (ESP32) o .zip (nRF52) para tu placa en los releases de MeshCore.",
+      "meshtastic": "Elige el .zip del release de firmware Meshtastic (firmware-esp32s3-….zip o firmware-nrf52840-….zip) o un .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Archivo de firmware",
+    "flash": "Flashear firmware",
+    "flashing": "Flasheando… {{progress}}%",
+    "imageReady": "Listo: {{name}} ({{size}})",
+    "imageVersion": "Versión: {{version}}",
+    "recovery": {
+      "docs": "Más: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: el bootloader ROM no se puede sobrescribir. Mantén BOOT, pulsa RESET, suelta BOOT y flashea de nuevo, o usa el flasher web del fabricante.",
+      "nrf52": "nRF52: doble toque en RESET para bootloader UF2 (aparece unidad), arrastra el .uf2 de la placa o reintenta aquí.",
+      "title": "Si falla el flasheo"
+    },
+    "releases": {
+      "meshcore": "Abrir releases de firmware MeshCore",
+      "meshtastic": "Abrir releases de firmware Meshtastic"
+    },
+    "successEsp32": "Firmware escrito y verificado. El dispositivo reinicia — espera unos 30 segundos y reconecta.",
+    "successNrf52": "Firmware enviado al bootloader. Reinicio — espera ~30 s y reconecta.",
+    "summary": "Instala o actualiza firmware por USB. Solo las placas listadas; lo demás se rechaza antes de escribir.",
+    "supportedBoards": "Placas compatibles: {{boards}}",
+    "title": "Flashear firmware del dispositivo",
+    "validating": "Comprobando firmware…",
+    "warnings": {
+      "batteryUnknown": "Nivel de batería desconocido — asegúrate de que esté cargado o alimentado externamente.",
+      "cable": "Cable USB de datos directo al equipo (sin hub) y no desconectes mientras flasheas.",
+      "connectionDrops": "La conexión con la radio se cortará al reiniciar.",
+      "espBootloader": "Mesh Hub reinicia la placa al bootloader ROM ESP32. Si no, mantén BOOT, pulsa RESET, suelta BOOT.",
+      "nrf52Bootloader": "nRF52 flashea por bootloader DFU serial. El bootloader no se toca; reintenta si falla.",
+      "settingsReset": "Imagen full-flash puede borrar ajustes, canales y claves. Exporta backup primero.",
+      "unverifiedBoard": "Radio no identificada — elección de placa sin verificar. Placa incorrecta puede inutilizar el dispositivo."
+    },
+    "warningsTitle": "Antes de flashear"
+  },
+  "flasher": {
+    "enterDfuMode": "Entrar en modo DFU",
+    "enterDfuHint": "Para placas nRF52: pone el dispositivo en modo de gestor de arranque USB DFU (1200 baudios táctiles).",
+    "flashing": "Intermitente… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Serial no está disponible en este entorno.",
+      "portSelectionCancelled": "Se canceló la selección del puerto serie.",
+      "portInUse": "El puerto serie ya está abierto. Detenga otras conexiones y vuelva a intentarlo.",
+      "generic": "Operación fallida: {{message}}",
+      "esp32SyncFailed": "No se ha podido sincronizar con el gestor de arranque ESP32. Compruebe el cable y el puerto USB, detenga otras aplicaciones que utilicen el puerto serie e inténtelo de nuevo.",
+      "flashTransferTooSmall": "La transferencia de firmware no se completó: casi no se escribieron datos. Confirme que ha seleccionado el puerto USB correcto y que la placa ha entrado en el modo de gestor de arranque.",
+      "flashMd5Mismatch": "La verificación del firmware falló después de escribir. Inténtelo de nuevo con un cable o puerto USB diferente; si persiste, vuelva a descargar el zip del firmware.",
+      "portSelectionTimedOut": "Se ha agotado el tiempo de espera de la selección del puerto serie. Elige un puerto de la lista en dos minutos o vuelve a intentar Flash para reutilizar el último puerto.",
+      "noSerialPorts": "No se encontraron puertos serie USB. Conecte su placa a través de USB e inténtelo nuevamente.",
+      "esp32FlashStalled": "La transferencia de firmware se detuvo sin progreso. Pruebe otro cable o puerto USB, entre en modo bootloader (mantenga BOOT, pulse RESET) y vuelva a flashear.",
+      "unknown": "Se produjo un error",
+      "esp32ChipMismatch": "El chip conectado no coincide con la placa. No se escribió nada. Revisa placa y puerto USB.",
+      "flashCancelled": "Flasheo cancelado.",
+      "imageExceedsFlash": "La imagen es mayor que la flash del dispositivo. No se escribió nada."
+    },
+    "selectSerialPort": "Seleccionar porto serie",
+    "noSerialPorts": "No se han encontrado puertos serie USB.",
+    "noSerialPortsHint": "Conecte su placa a través de USB. Los dispositivos Bluetooth en el registro se ignoran; solo se pueden usar puertos serie USB para parpadear.",
+    "lastUsedPort": "Usado por última vez",
+    "esp32Syncing": "Conectando al gestor de arranque ESP32..."
   }
 }

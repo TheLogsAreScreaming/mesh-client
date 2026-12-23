@@ -6135,5 +6135,119 @@
       "thunderstormHeavyHail": "Thunderstorm with heavy hail",
       "unknown": "Unknown conditions"
     }
+  },
+  "deviceFirmware": {
+    "title": "Flash device firmware",
+    "summary": "Install or update firmware over USB. Only the boards listed here are supported; anything else is refused before any data is written.",
+    "supportedBoards": "Supported boards: {{boards}}",
+    "boardLabel": "Board",
+    "boardPlaceholder": "Select your board…",
+    "boardLocked": "Detected from the connected radio: {{board}}",
+    "boardManualHint": "The radio was not identified automatically. Pick your board manually.",
+    "boardUnsupported": "The connected radio reports “{{reported}}”, which is not a supported flash target. Flashing is disabled.",
+    "firmwareFile": "Firmware file",
+    "fileHint": {
+      "meshtastic": "Choose the release .zip from the Meshtastic firmware releases (firmware-esp32s3-….zip or firmware-nrf52840-….zip), or a single .factory.bin / -ota.zip for your board.",
+      "meshcore": "Choose the companion-radio -merged.bin (ESP32) or .zip (nRF52) for your board from the MeshCore releases."
+    },
+    "validating": "Checking firmware…",
+    "imageReady": "Ready: {{name}} ({{size}})",
+    "imageVersion": "Version: {{version}}",
+    "checksum": {
+      "fileLabel": "File SHA-256",
+      "payloadLabel": "Image SHA-256",
+      "expectedLabel": "Expected SHA-256 (optional)",
+      "expectedHint": "Paste the digest shown next to the asset on the release page. A mismatch blocks flashing."
+    },
+    "acknowledge": "I confirm the USB-connected device is a {{board}}, it has a stable cable and power, and I have backed up my settings and keys.",
+    "enterDfuHint": "nRF52 boards must be in bootloader (DFU) mode first: use Enter DFU mode above, double-tap the reset button, or use the button below, then click Flash.",
+    "flash": "Flash firmware",
+    "flashing": "Flashing… {{progress}}%",
+    "cancel": "Cancel flash",
+    "cancelling": "Cancelling…",
+    "successEsp32": "Firmware written and verified. The device is rebooting — wait about 30 seconds, then reconnect.",
+    "successNrf52": "Firmware sent to the bootloader. The device is rebooting — wait about 30 seconds, then reconnect.",
+    "cancelled": "Flash cancelled. The device may need to be flashed again — see the recovery steps below.",
+    "warningsTitle": "Before you flash",
+    "warnings": {
+      "cable": "Use a data-capable USB cable plugged directly into the computer (no hub) and do not unplug the device while flashing.",
+      "batteryUnknown": "Battery level unknown — make sure the device is well charged or externally powered.",
+      "espBootloader": "Mesh Hub resets the board into the ESP32 ROM bootloader automatically. If it cannot, hold BOOT, tap RESET, release BOOT, then try again.",
+      "nrf52Bootloader": "nRF52 boards flash through the serial DFU bootloader. The bootloader itself is not touched, so a failed update can be retried.",
+      "settingsReset": "A full-flash image can erase device settings, channels, and keys. Export a backup first.",
+      "connectionDrops": "The radio connection will drop while the device reboots.",
+      "unverifiedBoard": "The radio was not identified automatically, so the board choice is unchecked. The wrong board can leave the device unbootable."
+    },
+    "blockers": {
+      "noBoard": "Select a board.",
+      "boardUnsupported": "The connected radio is not a supported board.",
+      "boardMismatch": "The selected board does not match the connected radio.",
+      "serialConnectionOpen": "Disconnect the radio's USB serial connection before flashing — Mesh Hub needs the port.",
+      "lowBattery": "Battery is below {{percent}}% — charge the device or plug it in, then retry.",
+      "noImage": "Select a valid firmware file.",
+      "notAcknowledged": "Confirm the checklist below."
+    },
+    "errors": {
+      "imageEmpty": "The firmware file is empty.",
+      "imageNameUnrecognized": "This file name is not a recognized firmware image for the selected board.",
+      "imageBoardMismatch": "This firmware is for a different board ({{detail}}). Select the matching board or a different file.",
+      "imageBoardMismatchGeneric": "This firmware is for a different board than the one selected.",
+      "imageNotFoundForBoard": "The archive does not contain a firmware image for the selected board.",
+      "imageNotFullImage": "This is not the full-flash image Mesh Hub writes (use the .factory.bin, -merged.bin, or DFU .zip).",
+      "imageNotCompanion": "This is not companion-radio firmware. Mesh Hub only flashes companion images.",
+      "imageAmbiguous": "The archive contains more than one matching image. Extract the exact file you want and select it.",
+      "imageHeaderInvalid": "The file is not a valid ESP32 firmware image.",
+      "imageChipMismatch": "The image was built for a different chip than the selected board.",
+      "imageTooLarge": "The image is larger than the selected board's flash.",
+      "imageTooSmall": "The file is too small to be a full-flash firmware image.",
+      "dfuPackageInvalid": "The nRF52 DFU package is invalid or unsupported (needs an application-only legacy serial DFU package with a matching checksum).",
+      "checksumInvalid": "The expected SHA-256 is not a valid 64-character hex digest.",
+      "checksumMismatch": "The file's SHA-256 does not match the expected digest. Do not flash it — download it again.",
+      "readFailed": "Could not read the firmware file."
+    },
+    "recovery": {
+      "title": "If a flash fails",
+      "esp32": "ESP32: the ROM bootloader cannot be overwritten. Hold BOOT, tap RESET, release BOOT, and flash again, or use the vendor web flasher.",
+      "nrf52": "nRF52: double-tap RESET to enter the UF2 bootloader (a drive appears), then drag the board's .uf2 onto it, or retry the flash here.",
+      "docs": "More detail: docs/troubleshooting.md, “Firmware flashing recovery”."
+    },
+    "releases": {
+      "meshtastic": "Open Meshtastic firmware releases",
+      "meshcore": "Open MeshCore firmware releases"
+    },
+    "aria": {
+      "board": "Board to flash",
+      "file": "Firmware file to flash",
+      "expectedSha": "Expected SHA-256 digest",
+      "acknowledge": "Confirm flash checklist",
+      "flash": "Flash firmware to the device",
+      "cancel": "Cancel the firmware flash"
+    }
+  },
+  "flasher": {
+    "selectSerialPort": "Select serial port",
+    "noSerialPorts": "No USB serial ports found.",
+    "noSerialPortsHint": "Connect your board over USB. Bluetooth devices in the log are ignored; only USB serial ports can be used for flashing.",
+    "lastUsedPort": "Last used",
+    "enterDfuMode": "Enter DFU mode",
+    "enterDfuHint": "For nRF52 boards: puts the device into USB DFU bootloader mode (1200 baud touch).",
+    "flashing": "Flashing… {{progress}}%",
+    "esp32Syncing": "Connecting to ESP32 bootloader…",
+    "errors": {
+      "webSerialUnsupported": "Web Serial is not available in this environment.",
+      "portSelectionCancelled": "Serial port selection was cancelled.",
+      "portSelectionTimedOut": "Serial port selection timed out. Pick a port from the list within two minutes, or retry flash to reuse the last port.",
+      "noSerialPorts": "No USB serial ports found. Connect your board over USB and try again.",
+      "portInUse": "Serial port is already open. Stop other connections and try again.",
+      "generic": "Operation failed: {{message}}",
+      "unknown": "An unexpected error occurred.",
+      "esp32SyncFailed": "Could not sync with the ESP32 bootloader. Unplug other serial apps, pick the correct USB port, then retry. If the board has a bad flash, hold BOOT (0), tap RESET (EN), release BOOT, and flash again.",
+      "flashTransferTooSmall": "Firmware transfer did not complete — almost no data was written. Confirm you selected the correct USB port and that the board entered bootloader mode.",
+      "flashMd5Mismatch": "Firmware verification failed after writing. Try again with a different USB cable or port; if it persists, re-download the firmware zip.",
+      "esp32FlashStalled": "Firmware transfer stalled with no progress. Try another USB cable or port, enter bootloader mode (hold BOOT, tap RESET), and flash again.",
+      "esp32ChipMismatch": "The connected chip does not match the selected board. Nothing was written. Check the board selection and the USB port.",
+      "imageExceedsFlash": "The firmware image is larger than the flash chip on the connected device. Nothing was written.",
+      "flashCancelled": "Flash cancelled."
+    }
   }
 }

@@ -6135,5 +6135,119 @@
     "unitIdTaken": "L'ID unità {{unitId}} è già assegnato a un altro contatto.",
     "teamMessagePrefix": "Messaggio del team:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Confermo che il dispositivo collegato via USB è un {{board}}, ha cavo e alimentazione stabili e ho eseguito il backup di impostazioni e chiavi.",
+    "aria": {
+      "acknowledge": "Conferma checklist flash",
+      "board": "Scheda da flashare",
+      "cancel": "Annulla flash firmware",
+      "expectedSha": "Digest SHA-256 atteso",
+      "file": "File firmware da flashare",
+      "flash": "Flash firmware sul dispositivo"
+    },
+    "blockers": {
+      "boardMismatch": "La scheda selezionata non corrisponde alla radio collegata.",
+      "boardUnsupported": "La radio collegata non è una scheda supportata.",
+      "lowBattery": "Batteria sotto il {{percent}}% — carica il dispositivo o collegalo all’alimentazione e riprova.",
+      "noBoard": "Seleziona una scheda.",
+      "noImage": "Seleziona un file firmware valido.",
+      "notAcknowledged": "Conferma la checklist sotto.",
+      "serialConnectionOpen": "Scollega la connessione seriale USB della radio prima del flash — Mesh Hub necessita della porta."
+    },
+    "boardLabel": "Scheda",
+    "boardLocked": "Rilevato dalla radio collegata: {{board}}",
+    "boardManualHint": "La radio non è stata identificata automaticamente. Scegli la scheda manualmente.",
+    "boardPlaceholder": "Seleziona la scheda…",
+    "boardUnsupported": "La radio collegata riporta «{{reported}}», che non è un target di flash supportato. Flash disabilitato.",
+    "cancel": "Annulla flash",
+    "cancelled": "Flash annullato. Potrebbe essere necessario riflashare — vedi recupero sotto.",
+    "cancelling": "Annullamento…",
+    "checksum": {
+      "expectedHint": "Incolla il digest mostrato accanto all’asset nella pagina release. Una discrepanza blocca il flash.",
+      "expectedLabel": "SHA-256 atteso (opzionale)",
+      "fileLabel": "SHA-256 file",
+      "payloadLabel": "SHA-256 immagine"
+    },
+    "enterDfuHint": "Le schede nRF52 devono essere in bootloader (DFU): usa Enter DFU mode sopra, doppio tap su reset o pulsante sotto, poi Flash.",
+    "errors": {
+      "checksumInvalid": "Lo SHA-256 atteso non è un digest hex valido di 64 caratteri.",
+      "checksumMismatch": "Lo SHA-256 del file non corrisponde al digest atteso. Non flashare — scarica di nuovo.",
+      "dfuPackageInvalid": "Il pacchetto DFU nRF52 non è valido o non supportato (DFU serial legacy solo applicazione con checksum corrispondente).",
+      "imageAmbiguous": "L’archivio contiene più immagini corrispondenti. Estrai il file esatto e selezionalo.",
+      "imageBoardMismatch": "Questo firmware è per un’altra scheda ({{detail}}). Scegli scheda o file diverso.",
+      "imageBoardMismatchGeneric": "Questo firmware è per una scheda diversa da quella selezionata.",
+      "imageChipMismatch": "L’immagine è stata compilata per un chip diverso dalla scheda selezionata.",
+      "imageEmpty": "Il file firmware è vuoto.",
+      "imageHeaderInvalid": "Il file non è un’immagine firmware ESP32 valida.",
+      "imageNameUnrecognized": "Questo nome file non è un’immagine firmware riconosciuta per la scheda selezionata.",
+      "imageNotCompanion": "Non è firmware companion radio. Mesh Hub flasha solo immagini companion.",
+      "imageNotFoundForBoard": "L’archivio non contiene immagine firmware per la scheda selezionata.",
+      "imageNotFullImage": "Non è l’immagine full-flash scritta da Mesh Hub (.factory.bin, -merged.bin o DFU .zip).",
+      "imageTooLarge": "L’immagine supera la flash della scheda selezionata.",
+      "imageTooSmall": "File troppo piccolo per immagine full-flash.",
+      "readFailed": "Impossibile leggere il file firmware."
+    },
+    "fileHint": {
+      "meshcore": "Scegli companion-radio -merged.bin (ESP32) o .zip (nRF52) per la scheda dalle release MeshCore.",
+      "meshtastic": "Scegli il .zip dalle release firmware Meshtastic (firmware-esp32s3-….zip o firmware-nrf52840-….zip) o singolo .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "File firmware",
+    "flash": "Flash firmware",
+    "flashing": "Flash in corso… {{progress}}%",
+    "imageReady": "Pronto: {{name}} ({{size}})",
+    "imageVersion": "Versione: {{version}}",
+    "recovery": {
+      "docs": "Dettagli: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: il bootloader ROM non si può sovrascrivere. Tieni BOOT, premi RESET, rilascia BOOT e riflasha, o flasher web del produttore.",
+      "nrf52": "nRF52: doppio tap RESET per bootloader UF2 (compare unità), trascina .uf2 della scheda o riprova qui.",
+      "title": "Se un flash fallisce"
+    },
+    "releases": {
+      "meshcore": "Apri release firmware MeshCore",
+      "meshtastic": "Apri release firmware Meshtastic"
+    },
+    "successEsp32": "Firmware scritto e verificato. Riavvio — attendi ~30 s e riconnetti.",
+    "successNrf52": "Firmware inviato al bootloader. Riavvio — attendi ~30 s e riconnetti.",
+    "summary": "Installa o aggiorna firmware via USB. Solo schede elencate; il resto è rifiutato prima della scrittura.",
+    "supportedBoards": "Schede supportate: {{boards}}",
+    "title": "Flash firmware dispositivo",
+    "validating": "Verifica firmware…",
+    "warnings": {
+      "batteryUnknown": "Livello batteria sconosciuto — carica o alimentazione esterna.",
+      "cable": "Cavo USB dati diretto al PC (no hub); non scollegare durante il flash.",
+      "connectionDrops": "La connessione radio cade al riavvio.",
+      "espBootloader": "Mesh Hub resetta la scheda nel bootloader ROM ESP32. Altrimenti BOOT, RESET, rilascia BOOT.",
+      "nrf52Bootloader": "nRF52 flasha via bootloader DFU seriale. Bootloader intatto; update fallito riprovabile.",
+      "settingsReset": "Immagine full-flash può cancellare impostazioni, canali e chiavi. Esporta backup prima.",
+      "unverifiedBoard": "Radio non identificata — scelta scheda non verificata. Scheda errata può rendere inutilizzabile."
+    },
+    "warningsTitle": "Prima del flash"
+  },
+  "flasher": {
+    "enterDfuMode": "Accedi alla modalità DFU",
+    "enterDfuHint": "Per schede nRF52: mette il dispositivo in modalità bootloader USB DFU (1200 baud touch).",
+    "flashing": "Lampeggiante… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Serial non è disponibile in questo ambiente.",
+      "portSelectionCancelled": "La selezione della porta seriale è stata annullata.",
+      "portInUse": "La porta seriale è già aperta. Interrompi le altre connessioni e riprova.",
+      "generic": "Operazione non riuscita: {{message}}",
+      "esp32SyncFailed": "Impossibile sincronizzare con il bootloader ESP32. Controllare il cavo e la porta USB, interrompere altre app utilizzando la porta seriale e riprovare.",
+      "flashTransferTooSmall": "Il trasferimento del firmware non è stato completato — quasi nessun dato è stato scritto. Confermare di aver selezionato la porta USB corretta e che la scheda sia entrata in modalità bootloader.",
+      "flashMd5Mismatch": "Verifica del firmware non riuscita dopo la scrittura. Riprovare con un altro cavo o porta USB; se persiste, scaricare nuovamente lo zip del firmware.",
+      "portSelectionTimedOut": "Timeout della selezione della porta seriale. Scegli una porta dall'elenco entro due minuti o riprova il flash per riutilizzare l'ultima porta.",
+      "noSerialPorts": "Nessuna porta seriale USB trovata. Collega la scheda tramite USB e riprova.",
+      "esp32FlashStalled": "Trasferimento firmware bloccato senza progressi. Provare un altro cavo o porta USB, entrare in modalità bootloader (tenere premuto BOOT, toccare RESET) e riflashare.",
+      "unknown": "Si è verificato un errore imprevisto.",
+      "esp32ChipMismatch": "Chip collegato non corrisponde alla scheda. Nulla scritto. Controlla scheda e porta USB.",
+      "flashCancelled": "Flash annullato.",
+      "imageExceedsFlash": "Immagine più grande della flash del dispositivo. Nulla scritto."
+    },
+    "selectSerialPort": "Selezionare la Porta Seriale.",
+    "noSerialPorts": "Nessuna porta seriale USB trovata.",
+    "noSerialPortsHint": "Collega la scheda tramite USB. I dispositivi Bluetooth nel registro vengono ignorati; solo le porte seriali USB possono essere utilizzate per il lampeggio.",
+    "lastUsedPort": "Ultimo usato",
+    "esp32Syncing": "Connessione al bootloader ESP32 in corso..."
   }
 }

@@ -1,0 +1,16 @@
+/** Visual states for the flash → provision → set-hash workflow buttons. */
+export type FlasherStepButtonState = 'disabled' | 'ready' | 'busy' | 'done';
+
+export function flasherStepButtonClass(state: FlasherStepButtonState): string {
+  const base = 'rounded px-3 py-1.5 text-label font-medium disabled:cursor-not-allowed';
+  switch (state) {
+    case 'disabled':
+      return `${base} border border-ink-600 text-ink-200 disabled:opacity-60`;
+    case 'ready':
+      return `${base} bg-brand-green text-app-bg hover:bg-brand-green/90`;
+    case 'busy':
+      return `${base} bg-brand-green/80 text-app-bg`;
+    case 'done':
+      return `${base} bg-brand-green text-app-bg hover:bg-brand-green/90`;
+  }
+}

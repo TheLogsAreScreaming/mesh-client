@@ -54,11 +54,12 @@ Application source (Electron main / preload / renderer) is **GPL-3.0-or-later**;
 
 ### Vendored
 
-| Source / file                                                                             | License   | Role                                                                                      |
-| ----------------------------------------------------------------------------------------- | --------- | ----------------------------------------------------------------------------------------- |
-| `src/renderer/lib/mecp/engine/` ([xiang-dev-1/MECP](https://github.com/xiang-dev-1/MECP)) | GPLv3     | MECP encode/decode engine                                                                 |
-| `src/renderer/lib/mecp/languages/*.json`                                                  | CC BY 4.0 | MECP localized code/category strings (see upstream `LICENSE-LANGUAGES`)                   |
-| `resources/geo/cities15000.tsv` ([GeoNames](https://www.geonames.org/))                   | CC BY 4.0 | Offline place lookup for weather forecasts on the map (`scripts/build-geo-gazetteer.mjs`) |
+| Source / file                                                                                                                                          | License   | Role                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `src/renderer/lib/mecp/engine/` ([xiang-dev-1/MECP](https://github.com/xiang-dev-1/MECP))                                                              | GPLv3     | MECP encode/decode engine                                                                                                  |
+| `src/renderer/lib/mecp/languages/*.json`                                                                                                               | CC BY 4.0 | MECP localized code/category strings (see upstream `LICENSE-LANGUAGES`)                                                    |
+| `resources/geo/cities15000.tsv` ([GeoNames](https://www.geonames.org/))                                                                                | CC BY 4.0 | Offline place lookup for weather forecasts on the map (`scripts/build-geo-gazetteer.mjs`)                                  |
+| `src/renderer/lib/flasher/` `nrf52DfuFlasher.ts`, `binaryUtils.ts`, `md5.ts` ([liamcottle/rnode-flasher](https://github.com/liamcottle/rnode-flasher)) | MIT       | nRF52 DFU flasher and helpers ported from rnode-flasher ([license](../src/renderer/lib/flasher/LICENSE-rnode-flasher.txt)) |
 
 ### Chat translation
 
