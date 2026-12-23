@@ -270,7 +270,9 @@ import {
   TELEMETRY_PANEL_INDEX,
 } from './lib/appTabMappings';
 import { SHELL_COMPACT_QUERY } from './lib/bottomNav';
+import { meshcoreChatMessageRoute, meshtasticChatMessageRoute } from './lib/chatMessageRoute';
 import { playMessageNotification } from './lib/chatNotifications';
+import { meshcoreMessageReceptionStats } from './lib/chatSignalReport';
 import { startCoiMemorySampler } from './lib/coiMemorySampler';
 import {
   deviceHeaderVariant,
@@ -648,7 +650,7 @@ function AppContent() {
     protocol: MeshProtocol;
     channel: number;
   } | null>(null);
-  const [, setPendingMessageFocus] = useState<PendingMessageFocus | null>(null);
+  const [pendingMessageFocus, setPendingMessageFocus] = useState<PendingMessageFocus | null>(null);
   const [globalMessageSearchOpen, setGlobalMessageSearchOpen] = useState(false);
   const [unifiedInboxOpen, setUnifiedInboxOpen] = useState(false);
   const [pendingSettingAnchor, setPendingSettingAnchor] = useState<PendingSettingAnchor | null>(
@@ -2941,6 +2943,12 @@ function AppContent() {
   const handleChannelTargetConsumed = useCallback(() => {
     setPendingChannelTarget(null);
   }, []);
+  const handleMessageFocusConsumed = useCallback(() => {
+    setPendingMessageFocus(null);
+  }, []);
+  const openGlobalMessageSearch = useCallback(() => {
+    setGlobalMessageSearchOpen(true);
+  }, []);
   const handleGlobalMessageSearchHit = useCallback(
     (hit: GlobalMessageSearchHit, query?: string) => {
       const dmPeer = hit.dmPeer;
@@ -4039,6 +4047,32 @@ function AppContent() {
                               key={protocol}
                               messages={chatMessagesForPanel}
                               messagesForUnread={activeUiMessages}
+                              getReceptionStats={
+                                capabilities.hasCompanionContactManagementConfig
+                                  ? (message) =>
+                                      meshcoreMessageReceptionStats(
+                                        message,
+                                        meshcoreRuntime.rawPackets,
+                                        meshcoreRuntime.channels,
+                                      )
+                                  : undefined
+                              }
+                              getMessageRoute={
+                                capabilities.messageRouteDetail === 'floodPath'
+                                  ? (message) =>
+                                      meshcoreChatMessageRoute(
+                                        message,
+                                        meshcoreRuntime.rawPackets,
+                                        meshcoreRuntime.channels,
+                                      )
+                                  : capabilities.messageRouteDetail === 'lastRelay'
+                                    ? (message) =>
+                                        meshtasticChatMessageRoute(
+                                          message,
+                                          meshtasticRuntime.rawPackets,
+                                        )
+                                    : undefined
+                              }
                               channels={chatChannelsForPanel}
                               meshcoreChannelSources={
                                 capabilities.hasCompanionContactManagementConfig
@@ -4068,6 +4102,7 @@ function AppContent() {
                                   : Array.from(meshcoreOwnNodeIdSet)
                               }
                               onSend={handleSend}
+                              composerDisabled={protocolSwitchPending}
                               onReact={selectByProtocol(sendReactionByProtocol, protocol)}
                               onResend={handleResend}
                               onNodeClick={setSelectedNodeId}
@@ -4089,6 +4124,13 @@ function AppContent() {
                                   : null
                               }
                               onChannelTargetConsumed={handleChannelTargetConsumed}
+                              initialMessageFocus={
+                                pendingMessageFocus?.protocol === protocol
+                                  ? pendingMessageFocus
+                                  : null
+                              }
+                              onMessageFocusConsumed={handleMessageFocusConsumed}
+                              onOpenGlobalMessageSearch={openGlobalMessageSearch}
                               isActive={activePanelIndex === 1}
                               protocol={protocol}
                               identityId={focusedIdentityId}

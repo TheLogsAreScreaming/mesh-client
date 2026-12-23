@@ -799,7 +799,23 @@
       "notRecorded": "Pakety v této síti zaznamenávají, kolik relé prošly, ne které.",
       "reachedYouInHops_few": "Dorazilo k vám přes {{count}} skoky",
       "reachedYouInHops_many": "Dorazilo k vám přes {{count}} skoku"
-    }
+    },
+    "sendSignalReport": "Odeslat zprávu o signálu",
+    "signalReportUnavailable": "Statistiky příjmu nejsou k dispozici nebo se nevejdou do jedné odpovědi.",
+    "unpinConversation": "Odepnout tuto konverzaci",
+    "pinConversation": "Připnout tuto konverzaci",
+    "unarchiveConversation": "Zrušit archivaci této konverzace",
+    "archiveConversation": "Archivovat tuto konverzaci",
+    "pinConversationFailed": "Pin se nepodařilo uložit. Úložiště může být plné nebo deaktivované.",
+    "archiveConversationFailed": "Archiv nelze uložit. Úložiště může být plné nebo deaktivované.",
+    "showArchivedConversations": "Zobrazit archivované konverzace ({{count}})",
+    "hideArchivedConversations": "Skrýt archivované konverzace",
+    "outboxScheduledEdit": "Upravit",
+    "outboxStatusScheduled": "Naplánováno na {{time}}",
+    "outboxStatusScheduledDue": "Naplánováno – čeká na odeslání",
+    "outboxScheduledEditAria": "Upravit naplánovanou zprávu",
+    "outboxScheduledSendNow": "Poslat nyní",
+    "outboxScheduledSendNowAria": "Odeslat naplánovanou zprávu nyní"
   },
   "chatPayload": {
     "mention": "Zmínit {{label}}",
@@ -1124,7 +1140,8 @@
     "stageAutoConnectingBle": "Připojení k {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Země]/[Stát], např. msh/CO/US",
@@ -3511,7 +3528,11 @@
       "scopeEffective": "Účinný rozsah odeslání: {{scope}}",
       "scopeHint": "Uloženo v této aplikaci pro toto rádio a kanál. Výchozí nastavení se řídí nastavením rádiového rozsahu. Přepsání platí dočasně pro odeslání a poté obnovení nastavení rádia. Konfigurace opakovače určuje přesměrování.",
       "scopeNeedsIdentity": "Předvolby rozsahu jsou k dispozici po zjištění identity rádia.",
-      "scopeSaveFailed": "Kanál uložen, ale jeho rozsah odeslání se v této aplikaci nepodařilo uložit. Zkuste to znovu."
+      "scopeSaveFailed": "Kanál uložen, ale jeho rozsah odeslání se v této aplikaci nepodařilo uložit. Zkuste to znovu.",
+      "keepOpen": "Po přidání ponechat otevřené",
+      "slotsFull": "Všechny pozice kanálů jsou obsazené. Před přidáním dalšího odeberte kanál.",
+      "added": "Kanál {{name}} byl přidán.",
+      "alreadyAdded": "Kanál {{name}} je již přidán."
     },
     "regions": {
       "UNSET": {
@@ -5798,7 +5819,8 @@
     "senderPlaceholder": "Jméno nebo id",
     "meshcore": "MeshCore",
     "meshtastic": "Meshtastic",
-    "directMessage": "Přímá zpráva"
+    "directMessage": "Přímá zpráva",
+    "openFromChat": "Prohledejte všechny konverzace"
   },
   "unifiedInbox": {
     "title": "Jednotná doručená pošta",

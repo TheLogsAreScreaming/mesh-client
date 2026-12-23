@@ -811,7 +811,23 @@
       "notRecorded": "Пакети в цій мережі записують, скільки ретрансляторів вони пройшли, а не які.",
       "reachedYouInHops_few": "Дійшло за {{count}} хопи",
       "reachedYouInHops_many": "Дійшло за {{count}} хопів"
-    }
+    },
+    "sendSignalReport": "Надіслати звіт про сигнал",
+    "signalReportUnavailable": "Статистика прийому недоступна або не вписується в одну відповідь.",
+    "pinConversation": "Закріпити цю розмову",
+    "unpinConversation": "Відкріпити цю розмову",
+    "pinConversationFailed": "Не вдалося зберегти PIN-код. Пам'ять може бути заповненою або вимкненою.",
+    "archiveConversation": "Архівувати цю розмову",
+    "unarchiveConversation": "Розпакувати цю розмову",
+    "archiveConversationFailed": "Не вдалося зберегти архів. Пам'ять може бути заповненою або вимкненою.",
+    "showArchivedConversations": "Показати архівні розмови ({{count}})",
+    "hideArchivedConversations": "Заархівовані розмови",
+    "outboxStatusScheduled": "Заплановано на {{time}}",
+    "outboxStatusScheduledDue": "Заплановано — очікування відправлення",
+    "outboxScheduledEdit": "Редагувати",
+    "outboxScheduledEditAria": "Редагувати заплановане повідомлення",
+    "outboxScheduledSendNow": "Відправити зараз",
+    "outboxScheduledSendNowAria": "Надіслати заплановане повідомлення зараз"
   },
   "chatPayload": {
     "mention": "Згадайте {{label}}",
@@ -1138,7 +1154,8 @@
     "stageAutoConnectingBle": "Підключення до {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Країна]/[Штат], напр. msh/CO/US",
@@ -3540,7 +3557,11 @@
       "scopeEffective": "Ефективна сфера надсилання: {{scope}}",
       "scopeHint": "Збережено в цьому додатку для цього радіо та каналу. За замовчуванням відповідає налаштуванням сфери дії радіоприймача. Тимчасово застосовуються перевизначення для надсилання та відновлення налаштувань радіо після цього. Конфігурація повторювача визначає переадресацію.",
       "scopeNeedsIdentity": "Налаштування сфери дії доступні після виявлення ідентичності радіо.",
-      "scopeSaveFailed": "Канал збережено, але його область надсилання не може бути збережена в цьому додатку. Повторіть спробу зберегти."
+      "scopeSaveFailed": "Канал збережено, але його область надсилання не може бути збережена в цьому додатку. Повторіть спробу зберегти.",
+      "keepOpen": "Залишити відкритим після додавання",
+      "slotsFull": "Усі слоти каналів зайняті. Видаліть канал, перш ніж додати інший.",
+      "added": "Канал {{name}} додано.",
+      "alreadyAdded": "Канал {{name}} уже додано."
     },
     "regions": {
       "UNSET": {
@@ -5839,7 +5860,8 @@
     "channel": "Канал {{index}}",
     "directMessage": "Безпосередній зв'язок",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Пошук у всіх розмовах"
   },
   "unifiedInbox": {
     "title": "Єдина папка «Вхідні»",

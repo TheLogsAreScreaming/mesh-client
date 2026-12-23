@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "Routes worden alleen weergegeven voor kanaalberichten.",
       "unavailableNotCaptured": "Route niet beschikbaar: routes worden alleen bewaard voor recente berichten van deze sessie.",
       "notRecorded": "Pakketten op dit netwerk registreren hoeveel relais ze hebben doorgegeven, niet welke."
-    }
+    },
+    "sendSignalReport": "Signaalrapport verzenden",
+    "signalReportUnavailable": "Ontvangststatistieken zijn niet beschikbaar of passen niet in één antwoord.",
+    "pinConversation": "Zet dit gesprek vast",
+    "unpinConversation": "Maak dit gesprek los",
+    "archiveConversation": "Archiveer dit gesprek",
+    "unarchiveConversation": "Haal dit gesprek uit het archief",
+    "pinConversationFailed": "Kan pincode niet opslaan. De opslag is mogelijk vol of uitgeschakeld.",
+    "archiveConversationFailed": "Kan archief niet opslaan. De opslag is mogelijk vol of uitgeschakeld.",
+    "hideArchivedConversations": "Gearchiveerde gesprekken verbergen",
+    "showArchivedConversations": "Gearchiveerde gesprekken tonen ({{count}})",
+    "outboxStatusScheduled": "Gepland op {{time}}",
+    "outboxScheduledEdit": "Bewerking",
+    "outboxScheduledEditAria": "Bewerk gepland bericht",
+    "outboxStatusScheduledDue": "Gepland — wachtend op verzending",
+    "outboxScheduledSendNowAria": "Stuur nu een gepland bericht",
+    "outboxScheduledSendNow": "Verstuur nu"
   },
   "chatPayload": {
     "mention": "Vermeld {{label}}",
@@ -1103,7 +1119,8 @@
     "stageAutoConnectingBle": "Verbinding maken met {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Land]/[Staat], b.v. msh/CO/US",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "Effectief verzendbereik: {{scope}}",
       "scopeHint": "Opgeslagen in deze app voor deze radio en dit kanaal. Standaard volgt de instelling Radiobereik. Overschrijvingen zijn tijdelijk van toepassing op verzendingen en herstellen de radio-instelling daarna. Herhalerconfiguratie bepaalt doorsturen.",
       "scopeNeedsIdentity": "Scope-voorkeuren zijn beschikbaar na ontdekking van radio-identiteit.",
-      "scopeSaveFailed": "Kanaal opgeslagen, maar het verzendbereik kon niet worden opgeslagen in deze app. Probeer opnieuw Opslaan."
+      "scopeSaveFailed": "Kanaal opgeslagen, maar het verzendbereik kon niet worden opgeslagen in deze app. Probeer opnieuw Opslaan.",
+      "keepOpen": "Open houden na toevoegen",
+      "slotsFull": "Alle kanaalplaatsen zijn bezet. Verwijder een kanaal voordat je er nog een toevoegt.",
+      "added": "{{name}} toegevoegd.",
+      "alreadyAdded": "{{name}} is al toegevoegd."
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "channel": "Kanaal {{index}}",
     "meshtastic": "Meshtastic",
     "meshcore": "MeshCore",
-    "directMessage": "Direct bericht"
+    "directMessage": "Direct bericht",
+    "openFromChat": "Doorzoek alle gesprekken"
   },
   "unifiedInbox": {
     "results": "Inbox-berichten",

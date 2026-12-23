@@ -811,7 +811,23 @@
       "notRecorded": "Пакеты в этой сети записывают, сколько ретрансляторов они прошли, а не какие.",
       "reachedYouInHops_few": "Дошло за {{count}} хопа",
       "reachedYouInHops_many": "Дошло за {{count}} хопов"
-    }
+    },
+    "sendSignalReport": "Отправить отчет о сигнале",
+    "signalReportUnavailable": "Статистика приема недоступна или не помещается в одном ответе.",
+    "unpinConversation": "Открепить этот разговор",
+    "pinConversation": "Закрепить этот разговор",
+    "pinConversationFailed": "Не удалось сохранить пин-код. Хранилище может быть заполнено или отключено.",
+    "unarchiveConversation": "Разархивировать этот разговор",
+    "archiveConversation": "Архивировать этот разговор",
+    "showArchivedConversations": "Показать архивированные разговоры ({{count}})",
+    "hideArchivedConversations": "Скрыть архивированные разговоры",
+    "archiveConversationFailed": "Не удалось сохранить архив. Хранилище может быть заполнено или отключено.",
+    "outboxScheduledEditAria": "Изменить запланированное сообщение",
+    "outboxScheduledEdit": "Редактировать",
+    "outboxScheduledSendNow": "Отправить сейчас",
+    "outboxStatusScheduled": "Запланировано на {{time}}",
+    "outboxScheduledSendNowAria": "Отправить запланированное сообщение сейчас",
+    "outboxStatusScheduledDue": "Запланировано — ждёт отправки"
   },
   "chatPayload": {
     "mention": "Упоминание {{label}}",
@@ -1138,7 +1154,8 @@
     "stageAutoConnectingBle": "Подключение к {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[Страна]/[Штат], например. мш/Колорадо/США",
@@ -3540,7 +3557,11 @@
       "scopeEffective": "Эффективная область отправки: {{scope}}",
       "scopeHint": "Сохранено в этом приложении для этого радио и канала. Значение по умолчанию соответствует настройке области действия радиоприемника. Переопределения применяются временно для отправки и восстановления настройки радио после этого. Конфигурация повторителя определяет пересылку.",
       "scopeNeedsIdentity": "Настройки области доступны после обнаружения идентификатора радиосвязи.",
-      "scopeSaveFailed": "Канал сохранен, но его область отправки не может быть сохранена в этом приложении. Повторите попытку сохранения."
+      "scopeSaveFailed": "Канал сохранен, но его область отправки не может быть сохранена в этом приложении. Повторите попытку сохранения.",
+      "keepOpen": "Оставить открытым после добавления",
+      "slotsFull": "Все слоты каналов заняты. Удалите канал, прежде чем добавить другой.",
+      "added": "Канал {{name}} добавлен.",
+      "alreadyAdded": "Канал {{name}} уже добавлен."
     },
     "regions": {
       "UNSET": {
@@ -5839,7 +5860,8 @@
     "meshtastic": "Meshtastic",
     "directMessage": "Прямое сообщение",
     "meshcore": "MeshCore",
-    "unavailable": "Поиск сообщений недоступен в этой среде."
+    "unavailable": "Поиск сообщений недоступен в этой среде.",
+    "openFromChat": "Искать все разговоры"
   },
   "unifiedInbox": {
     "open": "Открыть единый почтовый ящик",

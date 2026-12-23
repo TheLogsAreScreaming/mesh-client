@@ -781,7 +781,23 @@
       "unavailableDirectOrRoom": "Las rutas se muestran solo para mensajes de canal.",
       "unavailableNotCaptured": "Ruta no disponible: las rutas se mantienen solo para mensajes recientes de esta sesión.",
       "notRecorded": "Los paquetes en esta red registran cuántos relés pasaron, no cuáles."
-    }
+    },
+    "sendSignalReport": "Enviar informe de señal",
+    "signalReportUnavailable": "Las estadísticas de recepción no están disponibles o no caben en una respuesta.",
+    "pinConversation": "Fijar esta conversación",
+    "unpinConversation": "Desanclar esta conversación",
+    "pinConversationFailed": "No se ha podido guardar el PIN. El almacenamiento puede estar lleno o deshabilitado.",
+    "archiveConversation": "Archivar esta conversación",
+    "unarchiveConversation": "Desarchivar esta conversación",
+    "archiveConversationFailed": "No se ha podido guardar el archivo. El almacenamiento puede estar lleno o deshabilitado.",
+    "showArchivedConversations": "Mostrar conversaciones archivadas ({{count}})",
+    "hideArchivedConversations": "Conversaciones archivadas",
+    "outboxStatusScheduled": "Programado para {{time}}",
+    "outboxStatusScheduledDue": "Programado — esperando para enviar",
+    "outboxScheduledEdit": "Editar",
+    "outboxScheduledEditAria": "Editar mensaje programado",
+    "outboxScheduledSendNow": "Enviar ahora",
+    "outboxScheduledSendNowAria": "Enviar mensaje programado ahora"
   },
   "chatPayload": {
     "mention": "Mencionar {{label}}",
@@ -1104,7 +1120,8 @@
     "stageAutoConnectingBle": "Conectando a {{deviceName}}…",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "topicPrefixHelp": {
       "meshtastic": "msh/[País]/[Estado], p.e. msh/CO/EE.UU.",
@@ -3474,7 +3491,11 @@
       "scopeEffective": "Alcance de envío efectivo: {{scope}}",
       "scopeHint": "Guardado en esta aplicación para esta radio y canal. El valor predeterminado sigue a la configuración del alcance de radio. Las anulaciones se aplican temporalmente a los envíos y restauran la configuración de Radio después. La configuración del repetidor determina el reenvío.",
       "scopeNeedsIdentity": "Las preferencias de alcance están disponibles después del descubrimiento de identidad de radio.",
-      "scopeSaveFailed": "Canal guardado, pero su ámbito de envío no se ha podido guardar en esta aplicación. Vuelva a intentar guardar."
+      "scopeSaveFailed": "Canal guardado, pero su ámbito de envío no se ha podido guardar en esta aplicación. Vuelva a intentar guardar.",
+      "keepOpen": "Mantener abierto después de añadir",
+      "slotsFull": "Todos los espacios de canal están ocupados. Elimina un canal antes de añadir otro.",
+      "added": "Se añadió {{name}}.",
+      "alreadyAdded": "{{name}} ya está añadido."
     },
     "regions": {
       "UNSET": {
@@ -5741,7 +5762,8 @@
     "channel": "Canal {{index}}",
     "directMessage": "Mensajes Directos",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Buscar en todas las conversaciones"
   },
   "unifiedInbox": {
     "title": "Bandeja de entrada unificada",

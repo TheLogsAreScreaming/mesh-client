@@ -812,7 +812,23 @@
     "scheduleSendErrorPast": "Pick a time in the future.",
     "scheduleSendErrorFar": "Pick a time within the next 30 days.",
     "scheduleSendErrorEmpty": "Message cannot be empty.",
-    "scheduleSendFailed": "Could not save the scheduled message. Try again."
+    "scheduleSendFailed": "Could not save the scheduled message. Try again.",
+    "sendSignalReport": "Send signal report",
+    "signalReportUnavailable": "Reception stats are unavailable or do not fit in one reply.",
+    "pinConversation": "Pin this conversation",
+    "unpinConversation": "Unpin this conversation",
+    "pinConversationFailed": "Could not save pin. Storage may be full or disabled.",
+    "archiveConversation": "Archive this conversation",
+    "unarchiveConversation": "Unarchive this conversation",
+    "archiveConversationFailed": "Could not save archive. Storage may be full or disabled.",
+    "showArchivedConversations": "Show archived conversations ({{count}})",
+    "hideArchivedConversations": "Hide archived conversations",
+    "outboxStatusScheduled": "Scheduled for {{time}}",
+    "outboxStatusScheduledDue": "Scheduled — waiting to send",
+    "outboxScheduledEdit": "Edit",
+    "outboxScheduledEditAria": "Edit scheduled message",
+    "outboxScheduledSendNow": "Send now",
+    "outboxScheduledSendNowAria": "Send scheduled message now"
   },
   "chatPayload": {
     "mention": "Mention {{label}}",
@@ -1076,7 +1092,8 @@
     "radioConnection": "Radio Connection",
     "bleOwner": {
       "meshtastic": "Meshtastic",
-      "meshcore": "MeshCore"
+      "meshcore": "MeshCore",
+      "reticulum": "Reticulum"
     },
     "connectionType": "Connection Type",
     "bluetoothMac": "Bluetooth MAC",
@@ -3443,7 +3460,11 @@
       "scopeEffective": "Effective send scope: {{scope}}",
       "scopeHint": "Saved in this app for this radio and channel. Default follows the Radio scope setting. Overrides apply temporarily to sends and restore the Radio setting afterward. Repeater configuration determines forwarding.",
       "scopeNeedsIdentity": "Scope preferences are available after radio identity discovery.",
-      "scopeSaveFailed": "Channel saved, but its send scope could not be saved in this app. Retry Save."
+      "scopeSaveFailed": "Channel saved, but its send scope could not be saved in this app. Retry Save.",
+      "keepOpen": "Keep open after adding",
+      "slotsFull": "All channel slots are full. Remove a channel before adding another.",
+      "added": "{{name}} added.",
+      "alreadyAdded": "{{name}} is already added."
     },
     "roleFieldLabel": "Role",
     "rebroadcastModeLabel": "Rebroadcast Mode",
@@ -5342,7 +5363,8 @@
     "channel": "Channel {{index}}",
     "directMessage": "Direct message",
     "meshtastic": "Meshtastic",
-    "meshcore": "MeshCore"
+    "meshcore": "MeshCore",
+    "openFromChat": "Search all conversations"
   },
   "unifiedInbox": {
     "title": "Unified inbox",
