@@ -6135,5 +6135,119 @@
     "unitIdTaken": "L'ID d'unité {{unitId}} est déjà attribué à un autre contact.",
     "teamMessagePrefix": "Message de l'équipe :",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Je confirme que l’appareil connecté en USB est un {{board}}, qu’il a un câble et une alimentation stables et que j’ai sauvegardé mes paramètres et clés.",
+    "aria": {
+      "acknowledge": "Confirmer la liste de contrôle du flash",
+      "board": "Carte à flasher",
+      "cancel": "Annuler le flash du micrologiciel",
+      "expectedSha": "Empreinte SHA-256 attendue",
+      "file": "Fichier de micrologiciel à flasher",
+      "flash": "Flasher le micrologiciel sur l’appareil"
+    },
+    "blockers": {
+      "boardMismatch": "La carte sélectionnée ne correspond pas à la radio connectée.",
+      "boardUnsupported": "La radio connectée n’est pas une carte prise en charge.",
+      "lowBattery": "La batterie est inférieure à {{percent}} % — chargez l’appareil ou branchez-le, puis réessayez.",
+      "noBoard": "Sélectionnez une carte.",
+      "noImage": "Sélectionnez un fichier de micrologiciel valide.",
+      "notAcknowledged": "Confirmez la liste de contrôle ci-dessous.",
+      "serialConnectionOpen": "Déconnectez la liaison série USB de la radio avant le flash — Mesh Hub a besoin du port."
+    },
+    "boardLabel": "Carte",
+    "boardLocked": "Détecté depuis la radio connectée : {{board}}",
+    "boardManualHint": "La radio n’a pas été identifiée automatiquement. Choisissez votre carte manuellement.",
+    "boardPlaceholder": "Sélectionnez votre carte…",
+    "boardUnsupported": "La radio connectée indique « {{reported}} », qui n’est pas une cible de flash prise en charge. Le flash est désactivé.",
+    "cancel": "Annuler le flash",
+    "cancelled": "Flash annulé. L’appareil peut devoir être flashé à nouveau — voir la récupération ci-dessous.",
+    "cancelling": "Annulation…",
+    "checksum": {
+      "expectedHint": "Collez l’empreinte affichée à côté de l’actif sur la page de release. Une différence bloque le flash.",
+      "expectedLabel": "SHA-256 attendu (facultatif)",
+      "fileLabel": "SHA-256 du fichier",
+      "payloadLabel": "SHA-256 de l’image"
+    },
+    "enterDfuHint": "Les cartes nRF52 doivent être en bootloader (DFU) : Enter DFU mode ci-dessus, double appui sur reset ou bouton ci-dessous, puis Flash.",
+    "errors": {
+      "checksumInvalid": "Le SHA-256 attendu n’est pas une empreinte hex valide de 64 caractères.",
+      "checksumMismatch": "Le SHA-256 du fichier ne correspond pas à l’empreinte attendue. Ne flashez pas — retéléchargez.",
+      "dfuPackageInvalid": "Le paquet DFU nRF52 est invalide ou non pris en charge (DFU série legacy application seule avec checksum correspondant).",
+      "imageAmbiguous": "L’archive contient plusieurs images correspondantes. Extrayez le fichier exact et sélectionnez-le.",
+      "imageBoardMismatch": "Ce micrologiciel est pour une autre carte ({{detail}}). Choisissez la carte ou un autre fichier.",
+      "imageBoardMismatchGeneric": "Ce micrologiciel est pour une carte différente de celle sélectionnée.",
+      "imageChipMismatch": "L’image a été compilée pour une puce différente de la carte sélectionnée.",
+      "imageEmpty": "Le fichier de micrologiciel est vide.",
+      "imageHeaderInvalid": "Le fichier n’est pas une image ESP32 valide.",
+      "imageNameUnrecognized": "Ce nom de fichier n’est pas une image reconnue pour la carte sélectionnée.",
+      "imageNotCompanion": "Ce n’est pas un micrologiciel companion. Mesh Hub ne flashe que des images companion.",
+      "imageNotFoundForBoard": "L’archive ne contient pas d’image pour la carte sélectionnée.",
+      "imageNotFullImage": "Ce n’est pas l’image complète que Mesh Hub écrit (.factory.bin, -merged.bin ou DFU .zip).",
+      "imageTooLarge": "L’image dépasse la flash de la carte sélectionnée.",
+      "imageTooSmall": "Le fichier est trop petit pour une image full-flash.",
+      "readFailed": "Impossible de lire le fichier de micrologiciel."
+    },
+    "fileHint": {
+      "meshcore": "Choisissez companion-radio -merged.bin (ESP32) ou .zip (nRF52) pour votre carte dans les releases MeshCore.",
+      "meshtastic": "Choisissez le .zip des releases Meshtastic (firmware-esp32s3-….zip ou firmware-nrf52840-….zip) ou un .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Fichier du micrologiciel",
+    "flash": "Flasher le micrologiciel",
+    "flashing": "Flash… {{progress}} %",
+    "imageReady": "Prêt : {{name}} ({{size}})",
+    "imageVersion": "Version : {{version}}",
+    "recovery": {
+      "docs": "Plus : docs/troubleshooting.md, « Firmware flashing recovery ».",
+      "esp32": "ESP32 : le bootloader ROM ne peut pas être écrasé. Maintenez BOOT, appuyez sur RESET, relâchez BOOT et reflashez, ou flasher web du fabricant.",
+      "nrf52": "nRF52 : double appui sur RESET pour bootloader UF2 (lecteur apparaît), glissez le .uf2 de la carte ou réessayez ici.",
+      "title": "Si un flash échoue"
+    },
+    "releases": {
+      "meshcore": "Ouvrir les releases firmware MeshCore",
+      "meshtastic": "Ouvrir les releases firmware Meshtastic"
+    },
+    "successEsp32": "Micrologiciel écrit et vérifié. Redémarrage — attendez ~30 s puis reconnectez.",
+    "successNrf52": "Micrologiciel envoyé au bootloader. Redémarrage — attendez ~30 s puis reconnectez.",
+    "summary": "Installez ou mettez à jour le micrologiciel via USB. Seules les cartes listées ; le reste est refusé avant écriture.",
+    "supportedBoards": "Cartes prises en charge : {{boards}}",
+    "title": "Flasher le micrologiciel de l’appareil",
+    "validating": "Vérification du micrologiciel…",
+    "warnings": {
+      "batteryUnknown": "Niveau de batterie inconnu — chargez ou alimentez externement.",
+      "cable": "Câble USB données direct au PC (sans hub) ; ne débranchez pas pendant le flash.",
+      "connectionDrops": "La liaison radio sera coupée au redémarrage.",
+      "espBootloader": "Mesh Hub remet la carte en bootloader ROM ESP32. Sinon BOOT, RESET, relâchez BOOT.",
+      "nrf52Bootloader": "nRF52 flashe via bootloader DFU série. Bootloader intact ; échec réessayable.",
+      "settingsReset": "Image full-flash peut effacer paramètres, canaux et clés. Exportez d’abord une sauvegarde.",
+      "unverifiedBoard": "Radio non identifiée — choix de carte non vérifié. Mauvaise carte peut rendre l’appareil inutilisable."
+    },
+    "warningsTitle": "Avant de flasher"
+  },
+  "flasher": {
+    "enterDfuMode": "Passer en mode DFU",
+    "enterDfuHint": "Pour les cartes nRF52 : met l'appareil en mode chargeur de démarrage USB DFU (toucher 1 200 bauds).",
+    "flashing": "Clignotant… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Serial n'est pas disponible dans cet environnement.",
+      "portSelectionCancelled": "La sélection du port série a été annulée.",
+      "portInUse": "Le port série est déjà ouvert. Arrêtez les autres connexions et réessayez.",
+      "generic": "Échec de l'opération : {{message}}",
+      "esp32SyncFailed": "Impossible de synchroniser avec le chargeur d'amorçage ESP32. Vérifiez le câble et le port USB, arrêtez les autres applications à l'aide du port série et réessayez.",
+      "flashTransferTooSmall": "Le transfert du micrologiciel n'a pas été terminé — presque aucune donnée n'a été écrite. Confirmez que vous avez sélectionné le bon port USB et que la carte est entrée en mode bootloader.",
+      "flashMd5Mismatch": "La vérification du micrologiciel a échoué après l'écriture. Réessayez avec un câble ou un port USB différent ; si cela persiste, téléchargez à nouveau le code postal du micrologiciel.",
+      "portSelectionTimedOut": "La sélection du port série a expiré. Choisissez un port dans la liste dans les deux minutes, ou réessayez de clignoter pour réutiliser le dernier port.",
+      "noSerialPorts": "Aucun port série USB trouvé. Connectez votre carte via USB et réessayez.",
+      "esp32FlashStalled": "Le transfert du firmware est bloqué sans progression. Essayez un autre câble ou port USB, entrez en mode bootloader (maintenez BOOT, appuyez sur RESET) et flashez à nouveau.",
+      "unknown": "Une erreur inattendue s'est produite.",
+      "esp32ChipMismatch": "La puce connectée ne correspond pas à la carte. Rien écrit. Vérifiez carte et port USB.",
+      "flashCancelled": "Flash annulé.",
+      "imageExceedsFlash": "Image plus grande que la flash de l’appareil. Rien écrit."
+    },
+    "selectSerialPort": "Sélectionner le port série",
+    "noSerialPorts": "Aucun port série USB trouvé.",
+    "noSerialPortsHint": "Connectez votre carte via USB. Les périphériques Bluetooth dans le journal sont ignorés ; seuls les ports série USB peuvent être utilisés pour clignoter.",
+    "lastUsedPort": "Dernières utilisées",
+    "esp32Syncing": "Connexion au chargeur de démarrage ESP32…"
   }
 }

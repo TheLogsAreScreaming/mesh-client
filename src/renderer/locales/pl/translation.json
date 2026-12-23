@@ -6243,5 +6243,119 @@
     "unitIdTaken": "Identyfikator jednostki {{unitId}} jest już przypisany do innego kontaktu.",
     "teamMessagePrefix": "Wiadomość zespołowa:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Potwierdzam, że urządzenie podłączone przez USB to {{board}}, ma stabilny kabel i zasilanie oraz utworzyłem kopię ustawień i kluczy.",
+    "aria": {
+      "acknowledge": "Potwierdź listę kontrolną flashowania",
+      "board": "Płytka do flashowania",
+      "cancel": "Anuluj flashowanie firmware",
+      "expectedSha": "Oczekiwany skrót SHA-256",
+      "file": "Plik firmware do flashowania",
+      "flash": "Flashuj firmware na urządzenie"
+    },
+    "blockers": {
+      "boardMismatch": "Wybrana płytka nie pasuje do podłączonego radia.",
+      "boardUnsupported": "Podłączone radio nie jest obsługiwaną płytką.",
+      "lowBattery": "Bateria poniżej {{percent}}% — naładuj urządzenie lub podłącz zasilanie i spróbuj ponownie.",
+      "noBoard": "Wybierz płytkę.",
+      "noImage": "Wybierz prawidłowy plik firmware.",
+      "notAcknowledged": "Potwierdź listę kontrolną poniżej.",
+      "serialConnectionOpen": "Odłącz połączenie szeregowe USB radia przed flashowaniem — Mesh Hub potrzebuje portu."
+    },
+    "boardLabel": "Płytka",
+    "boardLocked": "Wykryto z podłączonego radia: {{board}}",
+    "boardManualHint": "Radio nie zostało rozpoznane automatycznie. Wybierz płytkę ręcznie.",
+    "boardPlaceholder": "Wybierz płytkę…",
+    "boardUnsupported": "Podłączone radio zgłasza «{{reported}}» — nieobsługiwany cel flashowania. Flashowanie wyłączone.",
+    "cancel": "Anuluj flash",
+    "cancelled": "Flash anulowany. Urządzenie może wymagać ponownego flashowania — patrz odzyskiwanie poniżej.",
+    "cancelling": "Anulowanie…",
+    "checksum": {
+      "expectedHint": "Wklej skrót obok pliku na stronie wydania. Niezgodność blokuje flashowanie.",
+      "expectedLabel": "Oczekiwany SHA-256 (opcjonalnie)",
+      "fileLabel": "SHA-256 pliku",
+      "payloadLabel": "SHA-256 obrazu"
+    },
+    "enterDfuHint": "Płytki nRF52 muszą być w bootloaderze (DFU): Enter DFU mode powyżej, dwukrotne reset lub przycisk poniżej, potem Flash.",
+    "errors": {
+      "checksumInvalid": "Oczekiwany SHA-256 nie jest prawidłowym 64-znakowym skrótem hex.",
+      "checksumMismatch": "SHA-256 pliku nie zgadza się z oczekiwanym skrótem. Nie flashuj — pobierz ponownie.",
+      "dfuPackageInvalid": "Pakiet DFU nRF52 jest nieprawidłowy lub nieobsługiwany (legacy serial DFU tylko aplikacja ze zgodną sumą).",
+      "imageAmbiguous": "Archiwum zawiera więcej niż jeden pasujący obraz. Rozpakuj właściwy plik i wybierz.",
+      "imageBoardMismatch": "Ten firmware jest na inną płytkę ({{detail}}). Wybierz pasującą płytkę lub inny plik.",
+      "imageBoardMismatchGeneric": "Ten firmware jest na inną płytkę niż wybrana.",
+      "imageChipMismatch": "Obraz zbudowano na inny układ niż wybrana płytka.",
+      "imageEmpty": "Plik firmware jest pusty.",
+      "imageHeaderInvalid": "Plik nie jest prawidłowym obrazem firmware ESP32.",
+      "imageNameUnrecognized": "Ta nazwa pliku nie jest rozpoznawanym obrazem firmware dla wybranej płytki.",
+      "imageNotCompanion": "To nie jest firmware radia companion. Mesh Hub flashuje tylko obrazy companion.",
+      "imageNotFoundForBoard": "Archiwum nie zawiera obrazu firmware dla wybranej płytki.",
+      "imageNotFullImage": "To nie pełny obraz flash zapisywany przez Mesh Hub (.factory.bin, -merged.bin lub DFU .zip).",
+      "imageTooLarge": "Obraz większy niż pamięć flash wybranej płytki.",
+      "imageTooSmall": "Plik za mały na obraz full-flash.",
+      "readFailed": "Nie udało się odczytać pliku firmware."
+    },
+    "fileHint": {
+      "meshcore": "Wybierz companion-radio -merged.bin (ESP32) lub .zip (nRF52) dla płytki z wydań MeshCore.",
+      "meshtastic": "Wybierz .zip z wydań firmware Meshtastic (firmware-esp32s3-….zip lub firmware-nrf52840-….zip) lub pojedynczy .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Plik firmware",
+    "flash": "Flashuj firmware",
+    "flashing": "Flashowanie… {{progress}}%",
+    "imageReady": "Gotowe: {{name}} ({{size}})",
+    "imageVersion": "Wersja: {{version}}",
+    "recovery": {
+      "docs": "Więcej: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: bootloader ROM nie da się nadpisać. Przytrzymaj BOOT, RESET, puść BOOT i flashuj ponownie lub web flasher producenta.",
+      "nrf52": "nRF52: dwukrotny RESET dla UF2 (pojawia się dysk), przeciągnij .uf2 płytki lub flashuj tutaj.",
+      "title": "Gdy flash się nie powiedzie"
+    },
+    "releases": {
+      "meshcore": "Otwórz wydania firmware MeshCore",
+      "meshtastic": "Otwórz wydania firmware Meshtastic"
+    },
+    "successEsp32": "Firmware zapisany i zweryfikowany. Restart — odczekaj ~30 s i połącz ponownie.",
+    "successNrf52": "Firmware wysłany do bootloadera. Restart — ~30 s i połącz ponownie.",
+    "summary": "Instaluj lub aktualizuj firmware przez USB. Tylko wymienione płytki; reszta odrzucona przed zapisem.",
+    "supportedBoards": "Obsługiwane płytki: {{boards}}",
+    "title": "Flashuj firmware urządzenia",
+    "validating": "Sprawdzanie firmware…",
+    "warnings": {
+      "batteryUnknown": "Poziom baterii nieznany — naładuj lub zasil zewnętrznie.",
+      "cable": "Kabel USB danych prosto do PC (bez huba); nie odłączaj podczas flashowania.",
+      "connectionDrops": "Połączenie z radiem zerwie się przy restarcie.",
+      "espBootloader": "Mesh Hub resetuje płytkę do bootloadera ROM ESP32. Inaczej BOOT, RESET, puść BOOT.",
+      "nrf52Bootloader": "nRF52 flashuje przez serial DFU. Bootloader niet dotykany; nieudany update można powtórzyć.",
+      "settingsReset": "Full-flash może skasować ustawienia, kanały i klucze. Najpierw eksport kopii.",
+      "unverifiedBoard": "Radio nie rozpoznane — wybór płytki niezweryfikowany. Zła płytka może zablokować urządzenie."
+    },
+    "warningsTitle": "Przed flashowaniem"
+  },
+  "flasher": {
+    "enterDfuMode": "Wejdź w tryb DFU",
+    "enterDfuHint": "Dla kart nRF52: ustawia urządzenie w tryb bootloadera USB DFU (dotyk 1200 bodów).",
+    "flashing": "Miga… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Serial internetowy nie jest dostępny w tym środowisku.",
+      "portSelectionCancelled": "Wybór portu szeregowego został anulowany.",
+      "portInUse": "Port szeregowy jest już otwarty. Zatrzymaj inne połączenia i spróbuj ponownie.",
+      "generic": "Operacja nie powiodła się: {{message}}",
+      "esp32SyncFailed": "Nie można zsynchronizować z programem rozruchowym ESP32. Sprawdź kabel USB i port, zatrzymaj inne aplikacje za pomocą portu szeregowego i spróbuj ponownie.",
+      "flashTransferTooSmall": "Transfer oprogramowania sprzętowego nie został zakończony — prawie nie zapisano żadnych danych. Potwierdź, że wybrałeś właściwy port USB i że płyta weszła w tryb ładowania rozruchowego.",
+      "flashMd5Mismatch": "Weryfikacja oprogramowania nie powiodła się po zapisaniu. Spróbuj ponownie z innym kablem USB lub portem. Jeśli problem nie ustąpi, pobierz ponownie plik ZIP oprogramowania sprzętowego.",
+      "portSelectionTimedOut": "Upłynął limit czasu wyboru portu szeregowego. Wybierz port z listy w ciągu dwóch minut lub spróbuj ponownie flash, aby ponownie użyć ostatniego portu.",
+      "noSerialPorts": "Nie znaleziono portów szeregowych USB. Podłącz płytę przez USB i spróbuj ponownie.",
+      "esp32FlashStalled": "Transfer firmware utknął bez postępu. Wypróbuj inny kabel lub port USB, przejdź do trybu bootloadera (przytrzymaj BOOT, stuknij RESET) i wgraj ponownie.",
+      "unknown": "Wystąpił nieoczekiwany błąd.",
+      "esp32ChipMismatch": "Chip nie pasuje do płytki. Nic nie zapisano. Sprawdź płytkę i USB.",
+      "flashCancelled": "Flash anulowany.",
+      "imageExceedsFlash": "Obraz większy niż flash urządzenia. Nic nie zapisano."
+    },
+    "selectSerialPort": "Wybierz port szeregowy",
+    "noSerialPorts": "Nie znaleziono portów szeregowych USB.",
+    "noSerialPortsHint": "Podłącz płytkę przez USB. Urządzenia Bluetooth w dzienniku są ignorowane; do migania można używać tylko portów szeregowych USB.",
+    "lastUsedPort": "Ostatnio użyte",
+    "esp32Syncing": "Łączenie z programem rozruchowym ESP32…"
   }
 }

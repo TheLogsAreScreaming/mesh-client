@@ -175,7 +175,7 @@ export interface ProtocolCapabilities {
   showsNodeNumHexId: boolean;
   /**
    * Admin tab: flash Meshtastic / MeshCore device firmware over USB (narrow board matrix in
-   * `lib/flasher/deviceFirmwareBoards.ts`). Reticulum uses the RNode flasher instead.
+   * `lib/flasher/deviceFirmwareBoards.ts`).
    */
   hasDeviceFirmwareFlash: boolean;
   /** Whether Cancel/disconnect should stop GATT BLE scanning (Meshtastic/MeshCore). */
@@ -248,7 +248,7 @@ export const MESHTASTIC_CAPABILITIES: ProtocolCapabilities = {
   messageRouteDetail: 'lastRelay',
   hasDiagnosticsPanel: true,
   showsNodeNumHexId: true,
-  hasDeviceFirmwareFlash: false,
+  hasDeviceFirmwareFlash: true,
   hasGattBleScanning: true,
 };
 
@@ -319,6 +319,6 @@ export const MESHCORE_CAPABILITIES: ProtocolCapabilities = {
   messageRouteDetail: 'floodPath',
   hasDiagnosticsPanel: true,
   showsNodeNumHexId: false,
-  hasDeviceFirmwareFlash: false,
+  hasDeviceFirmwareFlash: true,
   hasGattBleScanning: true,
 };

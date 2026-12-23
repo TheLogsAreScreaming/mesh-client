@@ -1,11 +1,14 @@
 import { useCallback, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 
+import type { DetectedFlashDevice } from '@/renderer/lib/flasher/deviceFirmwareBoards';
+import { DetailsChevron } from '@/renderer/lib/icons/detailsChevron';
 import type { ProtocolCapabilities } from '@/renderer/lib/radio/BaseRadioProvider';
 import type { ConfigTargetContext } from '@/renderer/lib/types';
 
 import CapabilityUnavailableHint from './CapabilityUnavailableHint';
 import { ConfirmModal } from './ConfirmModal';
+import { DeviceFirmwareFlashSection } from './flasher/DeviceFirmwareFlashSection';
 import MeshtasticRemoteShellSection from './MeshtasticRemoteShellSection';
 import { useToast } from './Toast';
 import { buttonClassName } from './ui/Button';
@@ -34,11 +37,14 @@ interface Props {
   onRebootOta?: (delay: number) => Promise<void>;
   onEnterDfu?: () => Promise<void>;
   onFactoryResetConfig?: () => Promise<void>;
+  /** Radio identity for the USB firmware flasher (board detection, battery, connection type). */
+  firmwareFlashDevice?: DetectedFlashDevice;
 }
 
 export default function AdminPanel({
   configTarget,
   capabilities,
+  firmwareFlashDevice,
   isConnected,
   onReboot,
   onShutdown,
@@ -230,6 +236,26 @@ export default function AdminPanel({
           </div>
         </div>
       </div>
+
+      {/* ═══ Firmware flash (local USB only) ═══ */}
+      {!isRemoteTarget && capabilities?.hasDeviceFirmwareFlash === false && (
+        <CapabilityUnavailableHint feature="firmwareFlash" capabilities={capabilities} />
+      )}
+      {!isRemoteTarget && capabilities?.hasDeviceFirmwareFlash === true && firmwareFlashDevice && (
+        <details
+          className="group rounded-modal border-warning-900 border"
+          data-testid="admin-firmware-flash"
+          data-setting-anchor="admin.firmware.flashDevice"
+        >
+          <summary className="hover:bg-ink-800 rounded-modal text-body-lg text-warning-400 flex cursor-pointer items-center justify-between px-4 py-3 font-medium transition-colors">
+            <span>{t('deviceFirmware.title')}</span>
+            <DetailsChevron className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
+          </summary>
+          <div className="px-4 pb-4">
+            <DeviceFirmwareFlashSection capabilities={capabilities} device={firmwareFlashDevice} />
+          </div>
+        </details>
+      )}
 
       {/* ═══ Remote shell (Meshtastic REMOTE_SHELL_APP; protocol exception, gated by capability) ═══ */}
       <MeshtasticRemoteShellSection

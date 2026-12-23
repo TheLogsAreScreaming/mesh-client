@@ -6135,5 +6135,119 @@
     "unitIdTaken": "Unit-ID {{unitId}} is al toegewezen aan een andere contactpersoon.",
     "teamMessagePrefix": "Teambericht:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Ik bevestig dat het via USB verbonden apparaat een {{board}} is, een stabiele kabel en voeding heeft en dat ik instellingen en sleutels heb geback-upt.",
+    "aria": {
+      "acknowledge": "Flash-checklist bevestigen",
+      "board": "Te flashen board",
+      "cancel": "Firmware-flash annuleren",
+      "expectedSha": "Verwachte SHA-256-digest",
+      "file": "Te flashen firmwarebestand",
+      "flash": "Firmware naar apparaat flashen"
+    },
+    "blockers": {
+      "boardMismatch": "Het geselecteerde board komt niet overeen met de verbonden radio.",
+      "boardUnsupported": "De verbonden radio is geen ondersteund board.",
+      "lowBattery": "Batterij onder {{percent}}% — laad het apparaat op of sluit het aan en probeer opnieuw.",
+      "noBoard": "Selecteer een board.",
+      "noImage": "Selecteer een geldig firmwarebestand.",
+      "notAcknowledged": "Bevestig de checklist hieronder.",
+      "serialConnectionOpen": "Koppel de USB-seriële verbinding van de radio los vóór het flashen — Mesh Hub heeft de poort nodig."
+    },
+    "boardLabel": "Board",
+    "boardLocked": "Gedetecteerd vanaf verbonden radio: {{board}}",
+    "boardManualHint": "De radio is niet automatisch herkend. Kies uw board handmatig.",
+    "boardPlaceholder": "Selecteer uw board…",
+    "boardUnsupported": "De verbonden radio meldt «{{reported}}», geen ondersteund flash-doel. Flashen is uitgeschakeld.",
+    "cancel": "Flash annuleren",
+    "cancelled": "Flash geannuleerd. Het apparaat moet mogelijk opnieuw worden geflasht — zie herstel hieronder.",
+    "cancelling": "Annuleren…",
+    "checksum": {
+      "expectedHint": "Plak de digest naast het bestand op de releasepagina. Afwijking blokkeert flashen.",
+      "expectedLabel": "Verwachte SHA-256 (optioneel)",
+      "fileLabel": "Bestand SHA-256",
+      "payloadLabel": "Image SHA-256"
+    },
+    "enterDfuHint": "nRF52-boards moeten eerst in bootloader (DFU) staan: Enter DFU mode hierboven, reset dubbel tikken of knop hieronder, daarna Flash.",
+    "errors": {
+      "checksumInvalid": "Verwachte SHA-256 is geen geldige hex-digest van 64 tekens.",
+      "checksumMismatch": "Bestand SHA-256 komt niet overeen met verwachte digest. Niet flashen — opnieuw downloaden.",
+      "dfuPackageInvalid": "Het nRF52 DFU-pakket is ongeldig of niet ondersteund (legacy serial DFU alleen applicatie met matching checksum).",
+      "imageAmbiguous": "Archief bevat meer dan één passende image. Pak het exacte bestand uit en selecteer het.",
+      "imageBoardMismatch": "Deze firmware is voor een ander board ({{detail}}). Kies passend board of ander bestand.",
+      "imageBoardMismatchGeneric": "Deze firmware is voor een ander board dan geselecteerd.",
+      "imageChipMismatch": "Image is gebouwd voor een andere chip dan het geselecteerde board.",
+      "imageEmpty": "Firmwarebestand is leeg.",
+      "imageHeaderInvalid": "Bestand is geen geldige ESP32-firmware-image.",
+      "imageNameUnrecognized": "Bestandsnaam is geen herkende firmware-image voor het geselecteerde board.",
+      "imageNotCompanion": "Dit is geen companion-radiofirmware. Mesh Hub flasht alleen companion-images.",
+      "imageNotFoundForBoard": "Archief bevat geen firmware-image voor geselecteerd board.",
+      "imageNotFullImage": "Niet de full-flash image die Mesh Hub schrijft (.factory.bin, -merged.bin of DFU .zip).",
+      "imageTooLarge": "Image is groter dan flash van geselecteerd board.",
+      "imageTooSmall": "Bestand te klein voor full-flash image.",
+      "readFailed": "Firmwarebestand kon niet worden gelezen."
+    },
+    "fileHint": {
+      "meshcore": "Kies companion-radio -merged.bin (ESP32) of .zip (nRF52) voor uw board uit MeshCore-releases.",
+      "meshtastic": "Kies release-.zip uit Meshtastic firmware-releases (firmware-esp32s3-….zip of firmware-nrf52840-….zip) of enkele .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Firmwarebestand",
+    "flash": "Firmware flashen",
+    "flashing": "Flashen… {{progress}}%",
+    "imageReady": "Gereed: {{name}} ({{size}})",
+    "imageVersion": "Versie: {{version}}",
+    "recovery": {
+      "docs": "Meer: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: ROM-bootloader kan niet overschreven worden. Houd BOOT, tik RESET, laat BOOT los en flash opnieuw, of vendor web flasher.",
+      "nrf52": "nRF52: reset dubbel tikken voor UF2-bootloader (schijf verschijnt), sleep .uf2 of flash hier opnieuw.",
+      "title": "Als flashen mislukt"
+    },
+    "releases": {
+      "meshcore": "MeshCore firmware-releases openen",
+      "meshtastic": "Meshtastic firmware-releases openen"
+    },
+    "successEsp32": "Firmware geschreven en geverifieerd. Herstart — wacht ~30 s en verbind opnieuw.",
+    "successNrf52": "Firmware naar bootloader gestuurd. Herstart — ~30 s wachten en opnieuw verbinden.",
+    "summary": "Firmware via USB installeren of bijwerken. Alleen boards hier; anders geweigerd vóór schrijven.",
+    "supportedBoards": "Ondersteunde boards: {{boards}}",
+    "title": "Apparaatfirmware flashen",
+    "validating": "Firmware controleren…",
+    "warnings": {
+      "batteryUnknown": "Batterijniveau onbekend — goed opladen of extern voeden.",
+      "cable": "Data-USB-kabel direct in computer (geen hub); niet loskoppelen tijdens flashen.",
+      "connectionDrops": "Radioverbinding valt weg bij herstart.",
+      "espBootloader": "Mesh Hub zet board in ESP32 ROM-bootloader. Anders BOOT, RESET, BOOT los.",
+      "nrf52Bootloader": "nRF52 flasht via serial DFU-bootloader. Bootloader blijft; mislukte update opnieuw.",
+      "settingsReset": "Full-flash kan instellingen, kanalen en sleutels wissen. Eerst backup exporteren.",
+      "unverifiedBoard": "Radio niet herkend — boardkeuze ongecontroleerd. Verkeerd board kan apparaat unbootable maken."
+    },
+    "warningsTitle": "Vóór het flashen"
+  },
+  "flasher": {
+    "enterDfuMode": "Ga naar de DFU-modus",
+    "enterDfuHint": "Voor nRF52-kaarten: zet het apparaat in de USB DFU-bootloadermodus (1200 baud touch).",
+    "flashing": "Knipperend… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Serial is niet beschikbaar in deze omgeving.",
+      "portSelectionCancelled": "Selectie van de seriële poort is geannuleerd.",
+      "portInUse": "Seriële poort is al open. Stop andere verbindingen en probeer het opnieuw.",
+      "generic": "Bewerking mislukt: {{message}}",
+      "esp32SyncFailed": "Kan niet synchroniseren met de ESP32-opstartlader. Controleer de USB-kabel en poort, stop andere apps met behulp van de seriële poort en probeer het opnieuw.",
+      "flashTransferTooSmall": "Firmware-overdracht is niet voltooid — er zijn bijna geen gegevens geschreven. Bevestig dat u de juiste USB-poort hebt geselecteerd en dat het bord in de bootloader-modus is gegaan.",
+      "flashMd5Mismatch": "Firmwareverificatie mislukt na schrijven. Probeer het opnieuw met een andere USB-kabel of poort; als het aanhoudt, download dan de ZIP-firmware opnieuw.",
+      "portSelectionTimedOut": "Er is een time-out opgetreden bij de selectie van de seriële poort. Kies binnen twee minuten een poort uit de lijst of probeer opnieuw te knipperen om de laatste poort opnieuw te gebruiken.",
+      "noSerialPorts": "Geen seriële USB-poorten gevonden. Sluit uw bord aan via USB en probeer het opnieuw.",
+      "esp32FlashStalled": "Firmwareoverdracht vastgelopen zonder voortgang. Probeer een andere USB-kabel of poort, ga naar de bootloader-modus (houd BOOT ingedrukt, tik op RESET) en flash opnieuw.",
+      "unknown": "Er is een onverwachte fout opgetreden.",
+      "esp32ChipMismatch": "Chip komt niet overeen met board. Niets geschreven. Controleer board en USB.",
+      "flashCancelled": "Flash geannuleerd.",
+      "imageExceedsFlash": "Image groter dan flash van apparaat. Niets geschreven."
+    },
+    "selectSerialPort": "Seriële poort selecteren",
+    "noSerialPorts": "Geen USB seriële poorten gevonden.",
+    "noSerialPortsHint": "Sluit uw bord aan via USB. Bluetooth-apparaten in het logboek worden genegeerd; alleen USB-seriële poorten kunnen worden gebruikt om te knipperen.",
+    "lastUsedPort": "Laatst gebruikt",
+    "esp32Syncing": "Verbinding maken met ESP32-opstartlader..."
   }
 }

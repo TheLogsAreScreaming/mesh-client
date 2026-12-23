@@ -297,6 +297,7 @@ import {
   MESHCORE_FIRMWARE_RELEASES_URL,
   MESHTASTIC_FIRMWARE_RELEASES_URL,
 } from './lib/firmwareCheck';
+import { buildDetectedFlashDevice } from './lib/flasher/deviceFirmwareBoards';
 import { applyFontScale, loadFontScale } from './lib/fontScale';
 import {
   chatMessageFromSearchHit,
@@ -4813,6 +4814,13 @@ function AppContent() {
                                       ? meshtasticPanelActions.factoryResetConfig
                                       : undefined
                                   }
+                                  firmwareFlashDevice={buildDetectedFlashDevice(protocol, {
+                                    isConnected: isOperational,
+                                    state: activeConnectionView.state,
+                                    meshtasticHwModel: meshtasticUiNodes.get(
+                                      meshtasticConnectionView.state.myNodeNum,
+                                    )?.hw_model,
+                                  })}
                                 />
                               }
                             </Suspense>

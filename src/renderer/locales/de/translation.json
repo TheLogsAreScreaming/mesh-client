@@ -6135,5 +6135,119 @@
     "unitIdTaken": "Die Einheiten-ID {{unitId}} ist bereits einem anderen Kontakt zugewiesen.",
     "teamMessagePrefix": "Teamnachricht:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "Ich bestätige, dass das USB-verbundene Gerät ein {{board}} ist, es einen stabilen Kabelanschluss und Stromversorgung hat und ich Einstellungen und Schlüssel gesichert habe.",
+    "aria": {
+      "acknowledge": "Flash-Checkliste bestätigen",
+      "board": "Zu flashendes Board",
+      "cancel": "Firmware-Flash abbrechen",
+      "expectedSha": "Erwartete SHA-256-Prüfsumme",
+      "file": "Zu flashende Firmware-Datei",
+      "flash": "Firmware auf das Gerät flashen"
+    },
+    "blockers": {
+      "boardMismatch": "Das ausgewählte Board passt nicht zum verbundenen Funkgerät.",
+      "boardUnsupported": "Das verbundene Funkgerät ist kein unterstütztes Board.",
+      "lowBattery": "Akku unter {{percent}} % — Gerät laden oder ans Netzteil anschließen und erneut versuchen.",
+      "noBoard": "Board auswählen.",
+      "noImage": "Gültige Firmware-Datei auswählen.",
+      "notAcknowledged": "Bestätigen Sie die Checkliste unten.",
+      "serialConnectionOpen": "Trennen Sie die USB-Serial-Verbindung des Funkgeräts vor dem Flashen — Mesh Hub benötigt den Port."
+    },
+    "boardLabel": "Board",
+    "boardLocked": "Vom verbundenen Funkgerät erkannt: {{board}}",
+    "boardManualHint": "Das Funkgerät wurde nicht automatisch erkannt. Wählen Sie Ihr Board manuell.",
+    "boardPlaceholder": "Board auswählen…",
+    "boardUnsupported": "Das verbundene Funkgerät meldet „{{reported}}“ — kein unterstütztes Flash-Ziel. Flashen ist deaktiviert.",
+    "cancel": "Flash abbrechen",
+    "cancelled": "Flash abgebrochen. Das Gerät muss möglicherweise erneut geflasht werden — siehe Wiederherstellung unten.",
+    "cancelling": "Wird abgebrochen…",
+    "checksum": {
+      "expectedHint": "Fügen Sie die Prüfsumme neben dem Asset auf der Release-Seite ein. Abweichung blockiert das Flashen.",
+      "expectedLabel": "Erwartete SHA-256 (optional)",
+      "fileLabel": "Datei SHA-256",
+      "payloadLabel": "Image SHA-256"
+    },
+    "enterDfuHint": "nRF52-Boards müssen zuerst im Bootloader (DFU) sein: Enter DFU mode oben, Reset doppelt tippen oder Schaltfläche unten, dann Flash.",
+    "errors": {
+      "checksumInvalid": "Die erwartete SHA-256 ist keine gültige 64-stellige Hex-Prüfsumme.",
+      "checksumMismatch": "Die Datei-SHA-256 stimmt nicht mit der erwarteten Prüfsumme überein. Nicht flashen — erneut herunterladen.",
+      "dfuPackageInvalid": "Das nRF52-DFU-Paket ist ungültig oder nicht unterstützt (legacy Serial-DFU nur Anwendung mit passender Prüfsumme).",
+      "imageAmbiguous": "Das Archiv enthält mehr als ein passendes Image. Entpacken Sie die gewünschte Datei und wählen Sie sie.",
+      "imageBoardMismatch": "Diese Firmware ist für ein anderes Board ({{detail}}). Passendes Board oder andere Datei wählen.",
+      "imageBoardMismatchGeneric": "Diese Firmware ist für ein anderes Board als das ausgewählte.",
+      "imageChipMismatch": "Das Image wurde für einen anderen Chip als das gewählte Board gebaut.",
+      "imageEmpty": "Die Firmware-Datei ist leer.",
+      "imageHeaderInvalid": "Die Datei ist kein gültiges ESP32-Firmware-Image.",
+      "imageNameUnrecognized": "Dieser Dateiname ist kein erkanntes Firmware-Image für das gewählte Board.",
+      "imageNotCompanion": "Das ist keine Companion-Radio-Firmware. Mesh Hub flasht nur Companion-Images.",
+      "imageNotFoundForBoard": "Das Archiv enthält kein Firmware-Image für das gewählte Board.",
+      "imageNotFullImage": "Das ist nicht das Full-Flash-Image, das Mesh Hub schreibt (.factory.bin, -merged.bin oder DFU .zip).",
+      "imageTooLarge": "Das Image ist größer als der Flash des gewählten Boards.",
+      "imageTooSmall": "Die Datei ist zu klein für ein Full-Flash-Firmware-Image.",
+      "readFailed": "Firmware-Datei konnte nicht gelesen werden."
+    },
+    "fileHint": {
+      "meshcore": "Wählen Sie companion-radio -merged.bin (ESP32) oder .zip (nRF52) für Ihr Board aus den MeshCore-Releases.",
+      "meshtastic": "Wählen Sie die Release-.zip aus Meshtastic-Firmware-Releases (firmware-esp32s3-….zip oder firmware-nrf52840-….zip) oder einzelne .factory.bin / -ota.zip."
+    },
+    "firmwareFile": "Firmware-Datei",
+    "flash": "Firmware flashen",
+    "flashing": "Flashen… {{progress}}%",
+    "imageReady": "Bereit: {{name}} ({{size}})",
+    "imageVersion": "Version: {{version}}",
+    "recovery": {
+      "docs": "Mehr: docs/troubleshooting.md, „Firmware flashing recovery“.",
+      "esp32": "ESP32: ROM-Bootloader kann nicht überschrieben werden. BOOT halten, RESET tippen, BOOT loslassen und erneut flashen oder Web-Flasher des Herstellers.",
+      "nrf52": "nRF52: RESET doppelt tippen für UF2-Bootloader (Laufwerk erscheint), .uf2 aufs Laufwerk ziehen oder hier erneut flashen.",
+      "title": "Wenn ein Flash fehlschlägt"
+    },
+    "releases": {
+      "meshcore": "MeshCore-Firmware-Releases öffnen",
+      "meshtastic": "Meshtastic-Firmware-Releases öffnen"
+    },
+    "successEsp32": "Firmware geschrieben und verifiziert. Gerät startet neu — ca. 30 Sekunden warten, dann erneut verbinden.",
+    "successNrf52": "Firmware an Bootloader gesendet. Gerät startet neu — ca. 30 Sekunden warten, dann verbinden.",
+    "summary": "Firmware per USB installieren oder aktualisieren. Nur gelistete Boards werden unterstützt; anderes wird vor dem Schreiben abgelehnt.",
+    "supportedBoards": "Unterstützte Boards: {{boards}}",
+    "title": "Geräte-Firmware flashen",
+    "validating": "Firmware wird geprüft…",
+    "warnings": {
+      "batteryUnknown": "Akkustand unbekannt — Gerät gut laden oder extern versorgen.",
+      "cable": "Daten-USB-Kabel direkt am Computer (ohne Hub); Gerät beim Flashen nicht trennen.",
+      "connectionDrops": "Funkverbindung bricht beim Neustart ab.",
+      "espBootloader": "Mesh Hub setzt das Board automatisch in den ESP32-ROM-Bootloader. Sonst BOOT halten, RESET tippen, BOOT loslassen.",
+      "nrf52Bootloader": "nRF52 flasht über Serial-DFU-Bootloader. Bootloader unverändert; fehlgeschlagenes Update wiederholbar.",
+      "settingsReset": "Full-Flash kann Einstellungen, Kanäle und Schlüssel löschen. Zuerst Backup exportieren.",
+      "unverifiedBoard": "Funkgerät nicht erkannt — Boardwahl ungeprüft. Falsches Board kann Gerät unbootbar machen."
+    },
+    "warningsTitle": "Vor dem Flashen"
+  },
+  "flasher": {
+    "enterDfuMode": "Wechseln Sie in den DFU-Modus",
+    "enterDfuHint": "Für nRF52-Karten: Versetzt das Gerät in den USB-DFU-Bootloader-Modus (1200 Baud Touch).",
+    "flashing": "Blinkt… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Serial ist in dieser Umgebung nicht verfügbar.",
+      "portSelectionCancelled": "Die Auswahl der seriellen Schnittstelle wurde abgebrochen.",
+      "portInUse": "Die serielle Schnittstelle ist bereits geöffnet. Stoppen Sie andere Verbindungen und versuchen Sie es erneut.",
+      "generic": "Vorgang fehlgeschlagen: {{message}}",
+      "esp32SyncFailed": "Konnte nicht mit dem ESP32-Bootloader synchronisiert werden. Überprüfen Sie das USB-Kabel und den Anschluss, stoppen Sie andere Apps über den seriellen Anschluss und versuchen Sie es erneut.",
+      "flashTransferTooSmall": "Die Firmware-Übertragung wurde nicht abgeschlossen — es wurden fast keine Daten geschrieben. Bestätigen Sie, dass Sie den richtigen USB-Anschluss ausgewählt haben und dass die Platine in den Bootloader-Modus gewechselt ist.",
+      "flashMd5Mismatch": "Die Firmware-Überprüfung ist nach dem Schreiben fehlgeschlagen. Versuchen Sie es erneut mit einem anderen USB-Kabel oder -Anschluss. Wenn dies weiterhin der Fall ist, laden Sie die Firmware-ZIP-Datei erneut herunter.",
+      "portSelectionTimedOut": "Zeitüberschreitung bei der Auswahl des seriellen Ports. Wählen Sie innerhalb von zwei Minuten einen Port aus der Liste aus oder versuchen Sie es erneut, um den letzten Port wiederzuverwenden.",
+      "noSerialPorts": "Keine seriellen USB-Anschlüsse gefunden. Schließen Sie Ihr Board über USB an und versuchen Sie es erneut.",
+      "esp32FlashStalled": "Firmware-Übertragung ohne Fortschritt blockiert. Versuchen Sie ein anderes USB-Kabel oder einen anderen Anschluss, wechseln Sie in den Bootloader-Modus (BOOT gedrückt halten, RESET antippen) und flashen Sie erneut.",
+      "unknown": "Ein unerwarteter Fehler ist aufgetreten.",
+      "esp32ChipMismatch": "Verbundener Chip passt nicht zum gewählten Board. Nichts geschrieben. Board und USB-Port prüfen.",
+      "flashCancelled": "Flash abgebrochen.",
+      "imageExceedsFlash": "Firmware-Image größer als Flash des Geräts. Nichts geschrieben."
+    },
+    "selectSerialPort": "Serielle Schnittstelle auswählen",
+    "noSerialPorts": "Keine seriellen USB-Anschlüsse gefunden.",
+    "noSerialPortsHint": "Schließen Sie Ihr Board über USB an. Bluetooth-Geräte im Protokoll werden ignoriert; nur serielle USB-Anschlüsse können zum Blinken verwendet werden.",
+    "lastUsedPort": "Zuletzt verwendet",
+    "esp32Syncing": "Verbindung zum ESP32-Bootloader wird hergestellt..."
   }
 }

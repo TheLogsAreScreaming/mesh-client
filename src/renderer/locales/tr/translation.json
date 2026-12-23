@@ -6135,5 +6135,119 @@
     "unitIdTaken": "{{unitId}} birim kimliği zaten başka bir kişiye atanmış.",
     "teamMessagePrefix": "Ekip Mesajı:",
     "teamComposeCount": "{{count}} / {{max}}"
+  },
+  "deviceFirmware": {
+    "acknowledge": "USB ile bağlı cihazın {{board}} olduğunu, kablo ve gücün stabil olduğunu ve ayarlarımı ve anahtarlarımı yedeklediğimi onaylıyorum.",
+    "aria": {
+      "acknowledge": "Flash kontrol listesini onayla",
+      "board": "Flaşlanacak kart",
+      "cancel": "Firmware flaşını iptal et",
+      "expectedSha": "Beklenen SHA-256 özeti",
+      "file": "Flaşlanacak firmware dosyası",
+      "flash": "Cihaza firmware yükle"
+    },
+    "blockers": {
+      "boardMismatch": "Seçilen kart bağlı radyo ile eşleşmiyor.",
+      "boardUnsupported": "Bağlı radyo desteklenen bir kart değil.",
+      "lowBattery": "Pil {{percent}}% altında — cihazı şarj edin veya prize takıp tekrar deneyin.",
+      "noBoard": "Bir kart seçin.",
+      "noImage": "Geçerli bir firmware dosyası seçin.",
+      "notAcknowledged": "Aşağıdaki kontrol listesini onaylayın.",
+      "serialConnectionOpen": "Flaşlamadan önce radyonun USB seri bağlantısını kesin — Mesh Hub porta ihtiyaç duyar."
+    },
+    "boardLabel": "Kart",
+    "boardLocked": "Bağlı radyodan algılandı: {{board}}",
+    "boardManualHint": "Radyo otomatik tanımlanmadı. Kartınızı elle seçin.",
+    "boardPlaceholder": "Kartınızı seçin…",
+    "boardUnsupported": "Bağlı radyo «{{reported}}» bildiriyor; desteklenmeyen hedef. Flaş devre dışı.",
+    "cancel": "Flaşı iptal et",
+    "cancelled": "Flaş iptal edildi. Cihazın yeniden flaşlanması gerekebilir — aşağıdaki kurtarmaya bakın.",
+    "cancelling": "İptal ediliyor…",
+    "checksum": {
+      "expectedHint": "Sürüm sayfasındaki özet değerini yapıştırın. Uyuşmazlık flaşı engeller.",
+      "expectedLabel": "Beklenen SHA-256 (isteğe bağlı)",
+      "fileLabel": "Dosya SHA-256",
+      "payloadLabel": "İmaj SHA-256"
+    },
+    "enterDfuHint": "nRF52 kartlar önce bootloader (DFU) modunda olmalı: yukarıdaki Enter DFU mode, reset çift dokunuş veya alttaki düğme, sonra Flash.",
+    "errors": {
+      "checksumInvalid": "Beklenen SHA-256 geçerli 64 karakterlik hex özet değil.",
+      "checksumMismatch": "Dosya SHA-256 beklenen özetle eşleşmiyor. Flaşlamayın — yeniden indirin.",
+      "dfuPackageInvalid": "nRF52 DFU paketi geçersiz veya desteklenmiyor (uygulama-only legacy serial DFU, eşleşen checksum gerekir).",
+      "imageAmbiguous": "Arşivde birden fazla eşleşen imaj var. Doğru dosyayı çıkarıp seçin.",
+      "imageBoardMismatch": "Bu firmware farklı kart içindir ({{detail}}). Uygun kart veya başka dosya seçin.",
+      "imageBoardMismatchGeneric": "Bu firmware seçilen karttan farklı kart içindir.",
+      "imageChipMismatch": "İmaj seçilen karttan farklı çip için derlenmiş.",
+      "imageEmpty": "Firmware dosyası boş.",
+      "imageHeaderInvalid": "Dosya geçerli ESP32 firmware imajı değil.",
+      "imageNameUnrecognized": "Dosya adı seçilen kart için tanınan firmware imajı değil.",
+      "imageNotCompanion": "Bu companion radyo firmware’i değil. Mesh Hub yalnızca companion imajları yükler.",
+      "imageNotFoundForBoard": "Arşivde seçilen kart için firmware imajı yok.",
+      "imageNotFullImage": "Mesh Hub’ın yazdığı full-flash imaj değil (.factory.bin, -merged.bin veya DFU .zip).",
+      "imageTooLarge": "İmaj seçilen kart flash’ından büyük.",
+      "imageTooSmall": "Dosya full-flash imajı için çok küçük.",
+      "readFailed": "Firmware dosyası okunamadı."
+    },
+    "fileHint": {
+      "meshcore": "MeshCore sürümlerinden kartınız için companion-radio -merged.bin (ESP32) veya .zip (nRF52) seçin.",
+      "meshtastic": "Meshtastic firmware sürümlerinden .zip (firmware-esp32s3-….zip veya firmware-nrf52840-….zip) veya tek .factory.bin / -ota.zip seçin."
+    },
+    "firmwareFile": "Firmware dosyası",
+    "flash": "Firmware yükle",
+    "flashing": "Flaşlanıyor… {{progress}}%",
+    "imageReady": "Hazır: {{name}} ({{size}})",
+    "imageVersion": "Sürüm: {{version}}",
+    "recovery": {
+      "docs": "Ayrıntı: docs/troubleshooting.md, «Firmware flashing recovery».",
+      "esp32": "ESP32: ROM bootloader üzerine yazılamaz. BOOT basılı RESET, bırakın ve tekrar flaşlayın veya web flasher.",
+      "nrf52": "nRF52: RESET çift dokunuş UF2 (sürücü görünür), .uf2 sürükleyin veya burada deneyin.",
+      "title": "Flaş başarısız olursa"
+    },
+    "releases": {
+      "meshcore": "MeshCore firmware sürümlerini aç",
+      "meshtastic": "Meshtastic firmware sürümlerini aç"
+    },
+    "successEsp32": "Firmware yazıldı ve doğrulandı. Yeniden başlıyor — ~30 sn bekleyip bağlanın.",
+    "successNrf52": "Firmware bootloader’a gönderildi. Yeniden başlıyor — ~30 sn bekleyin.",
+    "summary": "USB ile firmware kurun/güncelleyin. Yalnızca listelenen kartlar; diğerleri yazmadan reddedilir.",
+    "supportedBoards": "Desteklenen kartlar: {{boards}}",
+    "title": "Cihaz firmware’i yükle",
+    "validating": "Firmware denetleniyor…",
+    "warnings": {
+      "batteryUnknown": "Pil seviyesi bilinmiyor — şarj edin veya harici güç.",
+      "cable": "Veri USB kablosu doğrudan bilgisayara (hub yok); flaş sırasında çıkarmayın.",
+      "connectionDrops": "Yeniden başlatmada radyo bağlantısı kesilir.",
+      "espBootloader": "Mesh Hub kartı ESP32 ROM bootloader’a sıfırlar. Olmazsa BOOT, RESET, bırakın.",
+      "nrf52Bootloader": "nRF52 serial DFU bootloader ile. Bootloader’a dokunulmaz; başarısız güncelleme tekrarlanır.",
+      "settingsReset": "Full-flash ayarları, kanalları ve anahtarları silebilir. Önce yedek alın.",
+      "unverifiedBoard": "Radyo tanımlanmadı — kart seçimi doğrulanmadı. Yanlış kart cihazı kullanılamaz yapabilir."
+    },
+    "warningsTitle": "Flaşlamadan önce"
+  },
+  "flasher": {
+    "enterDfuMode": "DFU moduna girin",
+    "enterDfuHint": "NRF52 kartları için: cihazı USB DFU önyükleyici moduna geçirir (1200 baud touch).",
+    "flashing": "Yanıp sönüyor… {{progress}}%",
+    "errors": {
+      "webSerialUnsupported": "Web Dizisi bu ortamda mevcut değildir.",
+      "portSelectionCancelled": "Seri port seçimi iptal edildi.",
+      "portInUse": "Seri port zaten açık. Diğer bağlantıları durdurup tekrar deneyin.",
+      "generic": "İşlem başarısız oldu: {{message}}",
+      "esp32SyncFailed": "ESP32 önyükleyici ile senkronize edilemedi. USB kablosunu ve bağlantı noktasını kontrol edin, seri bağlantı noktasını kullanarak diğer uygulamaları durdurun ve tekrar deneyin.",
+      "flashTransferTooSmall": "Yazılım aktarımı tamamlanmadı — neredeyse hiç veri yazılmadı. Doğru USB bağlantı noktasını seçtiğinizden ve kartın önyükleyici moduna girdiğinden emin olun.",
+      "flashMd5Mismatch": "Yazılım doğrulaması yazıldıktan sonra başarısız oldu. Farklı bir USB kablosu veya bağlantı noktası ile tekrar deneyin; devam ederse, ürün yazılımı zip dosyasını yeniden indirin.",
+      "portSelectionTimedOut": "Seri bağlantı noktası seçimi zaman aşımına uğradı. İki dakika içinde listeden bir bağlantı noktası seçin veya son bağlantı noktasını yeniden kullanmak için flash'ı yeniden deneyin.",
+      "noSerialPorts": "Hiçbir USB seri bağlantı noktası bulunamadı. Anakartınızı USB üzerinden bağlayın ve tekrar deneyin.",
+      "esp32FlashStalled": "Ürün yazılımı aktarımı ilerleme olmadan durdu. Başka bir USB kablosu veya bağlantı noktası deneyin, önyükleyici moduna girin (BOOT'a basılı tutun, RESET'e dokunun) ve yeniden flash yapın.",
+      "unknown": "Beklenmedik bir hata oluştu.",
+      "esp32ChipMismatch": "Bağlı çip kartla eşleşmiyor. Yazılmadı. Kart ve USB’yi kontrol edin.",
+      "flashCancelled": "Flaş iptal edildi.",
+      "imageExceedsFlash": "İmaj cihaz flash’ından büyük. Yazılmadı."
+    },
+    "selectSerialPort": "COM… seri portunu seçin",
+    "noSerialPorts": "USB seri bağlantı noktası bulunamadı.",
+    "noSerialPortsHint": "Kartınızı USB üzerinden bağlayın. Günlükteki Bluetooth cihazları yok sayılır; yanıp sönmek için yalnızca USB seri bağlantı noktaları kullanılabilir.",
+    "lastUsedPort": "Son kullanılan",
+    "esp32Syncing": "ESP32 önyükleyiciye bağlanıyor…"
   }
 }
